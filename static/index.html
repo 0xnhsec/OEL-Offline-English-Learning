@@ -13,6 +13,7 @@
   })();
 </script>
 <link rel="stylesheet" href="/static/styles.css?v=6">
+<link rel="stylesheet" href="/static/aie.css?v=1">
 <link rel="icon" type="image/png" href="/static/assets/OEL.png">
 <link rel="apple-touch-icon" href="/static/assets/OEL.png">
 </head>
@@ -371,6 +372,22 @@
 
   <div class="col main">
     <div class="card">
+      <h3>Tutor AIE (panel di header)</h3>
+      <p class="hint">Tanpa API key, AIE tetap berfungsi offline: menjelaskan soal yang sedang kamu kerjakan dan mengecek kalimat dengan engine 26 pola lokal. Isi key hanya kalau mau jawaban AI penuh dari model eksternal (OpenAI-compatible). Key hanya tersimpan lokal di <span class="mono">.settings.json</span>.</p>
+      <label class="lbl">API base URL
+        <input type="text" id="setAiBase" placeholder="https://openrouter.ai/api/v1">
+      </label>
+      <label class="lbl">model
+        <input type="text" id="setAiModel" placeholder="openai/gpt-4o-mini">
+      </label>
+      <label class="lbl">API key
+        <input type="password" id="setAiKey" placeholder="kosong = mode lokal offline" autocomplete="off">
+      </label>
+      <button class="btn small" id="saveAiBtn">Simpan AIE</button>
+      <span class="meta" id="aiSaveMsg"></span>
+    </div>
+
+    <div class="card">
       <h3>Koreksi (lokal)</h3>
       <p class="hint">Koreksi grammar dijalankan sepenuhnya di server — engine aturan 26 pola, tanpa AI cloud, tanpa API key, tanpa internet. Dipakai oleh tombol “Minta koreksi”.</p>
       <p class="err" id="settingsErr"></p>
@@ -438,15 +455,16 @@
 </div>
 
 <script>
-  window.addEventListener("load", function () {
+  (function () {
     var splash = document.getElementById("splash");
     if (!splash) return;
     setTimeout(function () {
       splash.classList.add("out");
       setTimeout(function () { splash.remove(); }, 900);
     }, 3000);
-  });
+  })();
 </script>
-<script src="/static/app.js?v=5"></script>
+<script src="/static/aie.js?v=1"></script>
+<script src="/static/app.js?v=6"></script>
 </body>
 </html>

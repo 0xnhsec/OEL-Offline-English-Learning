@@ -44,6 +44,8 @@ const state = {
   settings: {
     ttsEngine: "auto", asrMode: "auto", rate: 1, pitch: 1,
     maxSentences: 2, maxWords: 30, wholeText: false,
+    aiApiKey: "", aiModel: "openai/gpt-4o-mini",
+    aiBaseUrl: "https://openrouter.ai/api/v1",
   },
   health: null,
   chunks: [], current: 0, filename: "", sourceText: "",
@@ -131,7 +133,12 @@ async function loadSettings() {
       pitch: Number(s.pitch) || 1,
       maxSentences: s.maxSentences, maxWords: s.maxWords,
       wholeText: Boolean(s.wholeText),
+      aiApiKey: s.aiApiKey || "", aiModel: s.aiModel || "",
+      aiBaseUrl: s.aiBaseUrl || "",
     });
+    if ($("setAiKey")) $("setAiKey").value = s.aiApiKey || "";
+    if ($("setAiModel")) $("setAiModel").value = s.aiModel || "";
+    if ($("setAiBase")) $("setAiBase").value = s.aiBaseUrl || "";
     $("setTts").value = s.ttsEngine;
     $("engineSelect").value = s.ttsEngine;
     $("setAsr").value = s.asrMode;
@@ -160,6 +167,9 @@ async function saveSettings(patch, quiet) {
     if (patch.maxSentences !== undefined) state.settings.maxSentences = s.maxSentences;
     if (patch.maxWords !== undefined) state.settings.maxWords = s.maxWords;
     if (patch.wholeText !== undefined) state.settings.wholeText = Boolean(s.wholeText);
+    if (patch.aiApiKey !== undefined) state.settings.aiApiKey = s.aiApiKey || "";
+    if (patch.aiModel !== undefined) state.settings.aiModel = s.aiModel || "";
+    if (patch.aiBaseUrl !== undefined) state.settings.aiBaseUrl = s.aiBaseUrl || "";
     if (!quiet) setStatus("settings tersimpan");
     updateHintTexts();
     return s;
@@ -337,10 +347,26 @@ function stopPlayback() {
   clearHighlight();
 }
 
+const SILENT_WAV = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+
+/* Buka elemen audio saat gesture klik, supaya play() setelah fetch TTS
+   (yang bisa beberapa detik) tidak ditolak sebagai "tanpa aktivasi". */
+function unlockAudio() {
+  try {
+    const audio = new Audio(SILENT_WAV);
+    state.currentAudio = audio;
+    const promise = audio.play();
+    if (promise && promise.catch) promise.catch(() => {});
+  } catch (_) { /* abaikan — playBlob akan membuat elemen baru bila perlu */ }
+}
+
 function playBlob(blob, ranges, absOffset, sentenceLen) {
   return new Promise((resolve, reject) => {
     const url = URL.createObjectURL(blob);
-    const audio = new Audio(url);
+    const audio = state.currentAudio instanceof HTMLAudioElement
+      ? state.currentAudio
+      : new Audio();
+    audio.src = url;
     state.currentAudio = audio;
     let raf = 0;
     const cleanup = () => {
@@ -383,6 +409,7 @@ async function playChunk() {
   if (!c) { setStatus("belum ada chunk"); return; }
   stopPlayback();
   state.stopFlag = false;
+  unlockAudio();
   setTransport(true);
   setStatus(`memutar dengan ${resolveEngineLabel()}…`);
   try {
@@ -975,6 +1002,16 @@ function bind() {
     applyTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
   });
   $("settingsBtn").addEventListener("click", () => switchView("settings"));
+  if ($("saveAiBtn")) {
+    $("saveAiBtn").addEventListener("click", async () => {
+      const saved = await saveSettings({
+        aiApiKey: $("setAiKey").value.trim(),
+        aiModel: $("setAiModel").value.trim(),
+        aiBaseUrl: $("setAiBase").value.trim(),
+      }, true);
+      if ($("aiSaveMsg")) $("aiSaveMsg").textContent = saved ? "tersimpan — panel AIE siap" : "gagal menyimpan";
+    });
+  }
 
   /* listen */
   $("pickBtn").addEventListener("click", () => $("fileInput").click());

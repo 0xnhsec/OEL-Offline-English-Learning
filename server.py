@@ -17,6 +17,8 @@ Endpoints
   GET  /api/leaderboard, POST /api/progress
   GET/POST /api/settings  local preferences (engines, chunking)
   GET  /api/version    folder yang dilayani + hash file static (cek "sudah ke-update?")
+  POST /api/aie/chat   tutor AIE (persona + konteks soal) · GET /api/aie/personas
+  POST /api/settings   aiApiKey/aiModel/aiBaseUrl opsional untuk mode API AIE
 """
 
 from __future__ import annotations
@@ -32,7 +34,7 @@ from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from eng import accounts, asr, coach, study, textutil, tts
+from eng import accounts, aie, asr, coach, study, textutil, tts
 
 ROOT = Path(__file__).resolve().parent
 STATIC_DIR = ROOT / "static"
@@ -51,6 +53,9 @@ DEFAULT_SETTINGS: dict[str, Any] = {
     "wholeText": False,
     "maxSentences": 2,
     "maxWords": 30,
+    "aiApiKey": "",
+    "aiModel": "openai/gpt-4o-mini",
+    "aiBaseUrl": "https://openrouter.ai/api/v1",
 }
 
 
@@ -486,9 +491,39 @@ async def get_settings() -> dict[str, Any]:
 async def post_settings(request: Request) -> dict[str, Any]:
     body = await request.json()
     allowed = {k: body[k] for k in
-               ("ttsEngine", "asrMode", "rate", "maxSentences", "maxWords") if k in body}
+               ("ttsEngine", "asrMode", "rate", "pitch", "wholeText",
+                "maxSentences", "maxWords", "aiApiKey", "aiModel", "aiBaseUrl") if k in body}
     save_settings(allowed)
     return _settings_view()
+
+
+# --------------------------------------------------------------------------- #
+# AIE — tutor panel
+# --------------------------------------------------------------------------- #
+
+@app.get("/api/aie/personas")
+async def aie_personas() -> dict[str, Any]:
+    return {"personas": aie.persona_meta()}
+
+
+@app.post("/api/aie/chat")
+async def aie_chat(request: Request) -> dict[str, Any]:
+    body = await request.json()
+    message = str(body.get("message") or "").strip()
+    if not message:
+        raise HTTPException(status_code=400, detail="pesan kosong")
+    if len(message) > 4000:
+        raise HTTPException(status_code=400, detail="pesan terlalu panjang (maks 4000 karakter)")
+    history = body.get("history") if isinstance(body.get("history"), list) else []
+    context = body.get("context") if isinstance(body.get("context"), dict) else {}
+    result = aie.chat(
+        message,
+        persona=str(body.get("persona") or ""),
+        context=context,
+        history=history,
+        settings=load_settings(),
+    )
+    return result
 
 
 accounts.AVATAR_DIR.mkdir(parents=True, exist_ok=True)

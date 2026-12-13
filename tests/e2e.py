@@ -255,6 +255,20 @@ def test_browser() -> None:
         check("home: two feature cards", cards == 2, f"{cards} cards")
         route = js("return document.querySelector('.home-card.learn').dataset.go;") or ""
         check("home: Learn card routes to /learn", route == "learn", route)
+        js("document.getElementById('aieLauncher').click();")
+        wait_js("return document.getElementById('aiePanel').classList.contains('open');", 10)
+        check("aie: panel opens from header", True)
+        js("document.querySelector('[data-persona=tegas]').click();")
+        tagline = js("return document.getElementById('aieTagline').textContent;") or ""
+        check("aie: persona Tegas aktif", "tajam" in tagline, tagline)
+        js("document.getElementById('aieInput').value='cek kalimat ini: The number of students are increasing';"
+           "document.getElementById('aieForm').requestSubmit();")
+        replied = wait_js(
+            "return document.getElementById('aieMsgs').innerText.includes('students is');", 20)
+        check("aie: cek kalimat dijawab lokal", bool(replied))
+        js("window.AIE.close();")
+        check("aie: panel menutup",
+              js("return document.getElementById('aiePanel').classList.contains('open');") is False)
         js("document.querySelector('.card-dots').click();")
         wait_js("return !document.getElementById('reportModal').hidden;", 10)
         issue = js("return document.getElementById('reportIssue').href;") or ""
@@ -301,6 +315,8 @@ def test_browser() -> None:
         shot("8-learn-dashboard")
         driver.get(f"{URL}/?sample=1")
         wait_js("return document.querySelectorAll('#chunkList li').length > 3;", 20)
+        # splash 3 detik menutupi layar di awal render — klik asli harus menunggu
+        wait_js("return !document.getElementById('splash');", 15)
         js(
             "window.__jsErrors = [];"
             "window.addEventListener('error', function(e){"

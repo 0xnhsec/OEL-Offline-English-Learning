@@ -76,6 +76,32 @@ Dipakai untuk melaporkan: soal yang salah, kunci jawaban keliru, penjelasan **Wh
 
 Implementasi: markup di [`static/index.html`](static/index.html) (`.card-dots` + `#reportModal`), gaya di [`static/styles.css`](static/styles.css), logika `openReport()` / `closeReport()` di [`static/app.js`](static/app.js).
 
+## AIE — tutor di panel geser
+
+Tombol **✦ AIE** di header (Home, dan header/kartu login Learn 101) membuka panel tutor yang **meluncur dari kanan dan bisa dibuka dari halaman mana pun** — Home, Listen, Practice, Study, Settings, sampai Learn 101. Panel membaca konteks layar saat ini (halaman aktif, soal yang sedang dikerjakan beserta status jawabannya, teks latihan) dan mengirimkannya ke AIE.
+
+Tiga persona, bisa diganti kapan saja dari panel (tersimpan lokal):
+
+| Persona | Gaya |
+|---|---|
+| **Natural** | Kalem, santai, gen-Z banget — penjelasan pelan-pelan tanpa menghakimi. |
+| **Tegas** | Tajam dan sarkas ke kemalasan, tapi tetap respek dan selalu ditutup apresiasi + langkah konkret. Kejam ke alasan, baik ke orangnya. |
+| **Unik** | Tutor cewek yang humoris: tegas menunjuk setiap kesalahan grammar, sesekali menyelipkan joke bahasa Inggris / celetukan playful ringan. |
+
+Yang bisa dilakukan AIE:
+
+- **Menjelaskan soal yang sedang dikerjakan** — kalau kunci belum dibuka, hanya diberi petunjuk (tidak membocorkan huruf jawaban); kalau sudah di-cek atau kamu minta langsung, dibahas Why + Trap-nya.
+- **Mengecek satu kalimat Inggris** — "Cek kalimat ini: ..." memakai engine 26 pola grammar lokal, output format Fix / Why / Try.
+- **Menjelaskan topik** — subject-verb agreement, article, tense, parts of speech, clause/phrase, passive; lengkap dengan latihan kilat.
+- **Menjawab cara pakai OEL** — navigasi tab, rekaman, avatar, laporan kesalahan, sampai cara menjalankan di Windows.
+
+Dua mode eksekusi:
+
+- **Lokal (default, offline):** tanpa API key, jawaban disusun dari konteks soal + engine grammar lokal + FAQ aplikasi. Tidak ada panggilan keluar.
+- **API (opsional):** isi `aiApiKey`, `aiModel`, `aiBaseUrl` di **Settings → Tutor AIE** (OpenAI-compatible, default OpenRouter `openai/gpt-4o-mini`). Persona menjadi system prompt dan konteks soal ikut dikirim. Key hanya tersimpan di `.settings.json` lokal (di-ignore git).
+
+Implementasi: [`eng/aie.py`](eng/aie.py) (persona + otak lokal/API), endpoint `POST /api/aie/chat` & `GET /api/aie/personas` di [`server.py`](server.py), panel bersama [`static/aie.js`](static/aie.js) + [`static/aie.css`](static/aie.css) yang dimuat Home dan Learn 101.
+
 ## Akun & leaderboard
 
 - **Akun default siap pakai:** username `user`, password `user` (dibuat otomatis saat pertama jalan).
