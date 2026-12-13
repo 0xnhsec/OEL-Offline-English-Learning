@@ -34,7 +34,7 @@ from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from eng import accounts, aie, asr, coach, study, textutil, tts
+from eng import accounts, aie, aie_store, asr, coach, study, textutil, tts
 
 ROOT = Path(__file__).resolve().parent
 STATIC_DIR = ROOT / "static"
@@ -514,16 +514,40 @@ async def aie_chat(request: Request) -> dict[str, Any]:
         raise HTTPException(status_code=400, detail="pesan kosong")
     if len(message) > 4000:
         raise HTTPException(status_code=400, detail="pesan terlalu panjang (maks 4000 karakter)")
-    history = body.get("history") if isinstance(body.get("history"), list) else []
+    persona_key = aie_store.normalize(str(body.get("persona") or ""))
     context = body.get("context") if isinstance(body.get("context"), dict) else {}
+    # Riwayat diambil dari database sesi persona ini sendiri (bukan dari
+    # klien), supaya tiap roleplay punya sesi yang terpisah dan persisten.
+    stored = aie_store.load_session(persona_key)
+    history = aie_store.history_for_api(persona_key, limit=10)
     result = aie.chat(
         message,
-        persona=str(body.get("persona") or ""),
+        persona=persona_key,
         context=context,
         history=history,
         settings=load_settings(),
     )
-    return result
+    aie_store.append_turn(
+        persona_key, message, result["reply"], result.get("mode", "local"),
+        context=aie._context_summary(context),
+    )
+    return {**result, "session": aie_store.summary(persona_key)}
+
+
+@app.get("/api/aie/session")
+async def aie_session(persona: str = "natural") -> dict[str, Any]:
+    return aie_store.load_session(persona)
+
+
+@app.get("/api/aie/sessions")
+async def aie_sessions() -> dict[str, Any]:
+    return {"sessions": aie_store.list_sessions()}
+
+
+@app.delete("/api/aie/session")
+async def aie_session_clear(persona: str = "natural") -> dict[str, Any]:
+    cleared = aie_store.clear_session(persona)
+    return {"persona": cleared["persona"], "session": aie_store.summary(persona)}
 
 
 accounts.AVATAR_DIR.mkdir(parents=True, exist_ok=True)

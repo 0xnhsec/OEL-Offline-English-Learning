@@ -9,3 +9,4 @@ shots/
 .users.json
 *.log
 .avatars/
+aie-db/

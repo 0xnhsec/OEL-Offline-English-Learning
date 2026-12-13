@@ -1,4 +1,4 @@
-/* AIE — slide-in tutor panel (shared Home + Learn 101) */
+/* AIE: slide-in tutor panel (shared Home + Learn 101) */
 
 .aie-launcher{
   display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;
@@ -159,3 +159,15 @@ html[data-theme="light"] .aie-foot{color:#8a937f}
   .aie-panel,.aie-backdrop,.aie-row,.aie-dots i{animation:none!important;transition:none!important}
 }
 .login-card .aie-launcher{margin-top:16px}
+.aie-sessionbar{
+  display:flex;align-items:center;gap:8px;padding:8px 16px 0;
+  font-family:var(--mono,ui-monospace,monospace);font-size:9.5px;letter-spacing:.03em;color:#77806f;
+}
+.aie-clear{
+  margin-left:auto;font:inherit;font-size:9.5px;padding:4px 9px;border-radius:999px;cursor:pointer;
+  color:#c98a8a;background:transparent;border:1px solid rgba(255,138,138,.3);
+  transition:transform .16s cubic-bezier(.34,1.35,.4,1),background .2s;
+}
+.aie-clear:hover{background:rgba(255,107,107,.12)}
+.aie-clear:active{transform:scale(.93)}
+html[data-theme="light"] .aie-sessionbar{color:#7a8474}

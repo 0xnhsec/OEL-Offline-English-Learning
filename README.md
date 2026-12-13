@@ -102,6 +102,8 @@ Dua mode eksekusi:
 
 Implementasi: [`eng/aie.py`](eng/aie.py) (persona + otak lokal/API), endpoint `POST /api/aie/chat` & `GET /api/aie/personas` di [`server.py`](server.py), panel bersama [`static/aie.js`](static/aie.js) + [`static/aie.css`](static/aie.css) yang dimuat Home dan Learn 101.
 
+**Sesi chat terpisah per persona**: tiap role punya database sendiri di folder `aie-db/` (`natural.json`, `tegas.json`, `unik.json`, di-ignore git) dan tidak pernah tercampur. Ganti persona di panel = ganti sesi; riwayat dimuat dari database saat panel dibuka dan tetap ada setelah reload. Di mode API, konteks percakapan yang dikirim ke model diambil dari sesi persona itu sendiri. Tombol **Bersihkan sesi ini** menghapus riwayat persona yang sedang aktif saja. Endpoint sesi: `GET /api/aie/session?persona=tegas`, `GET /api/aie/sessions`, `DELETE /api/aie/session?persona=tegas` (implementasi [`eng/aie_store.py`](eng/aie_store.py)). Teks jawaban AIE tidak memakai tanda strip panjang.
+
 ## Akun & leaderboard
 
 - **Akun default siap pakai:** username `user`, password `user` (dibuat otomatis saat pertama jalan).

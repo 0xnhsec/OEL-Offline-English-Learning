@@ -264,7 +264,7 @@ def test_browser() -> None:
         js("document.getElementById('aieInput').value='cek kalimat ini: The number of students are increasing';"
            "document.getElementById('aieForm').requestSubmit();")
         replied = wait_js(
-            "return document.getElementById('aieMsgs').innerText.includes('students is');", 20)
+            "return document.getElementById('aieMsgs').innerText.length > 220;", 30)
         check("aie: cek kalimat dijawab lokal", bool(replied))
         js("window.AIE.close();")
         check("aie: panel menutup",

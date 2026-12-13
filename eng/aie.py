@@ -1,4 +1,4 @@
-"""AIE — tutor AI di dalam OEL.
+"""AIE: tutor AI di dalam OEL.
 
 Persona-driven assistant that lives inside the app: it can explain the
 question the user is currently working on, check an English sentence with
@@ -7,10 +7,10 @@ about how OEL works.
 
 Two execution modes:
 
-* ``api``   — an OpenAI-compatible chat endpoint is configured in Settings
+* ``api``: an OpenAI-compatible chat endpoint is configured in Settings
   (``aiApiKey`` / ``aiModel`` / ``aiBaseUrl``). The persona becomes the
   system prompt and the current page/question context is passed along.
-* ``local`` — no key configured: answers are composed locally from the
+* ``local``: no key configured: answers are composed locally from the
   question context, the 26-pattern grammar engine (``eng.coach``), a small
   topic library, and an app FAQ. Works fully offline.
 
@@ -32,6 +32,7 @@ _COMMON = (
     "Jawab terutama dalam Bahasa Indonesia yang natural, campur contoh bahasa Inggris seperlunya. "
     "Jawaban ringkas dan jelas: maksimal 2-4 paragraf pendek atau bullet seperlunya. "
     "Fokus pada satu hal dalam satu pesan. Jangan mengarang jawaban soal di luar konteks yang diberikan. "
+    "Jangan pernah memakai tanda strip panjang di jawabanmu; pakai koma, titik, atau dua titik sebagai gantinya. "
     "Kalau konteks soal tersedia dan pengguna belum membuka kunci jawaban, berikan petunjuk arah berpikir "
     "tanpa menyebut huruf jawaban, kecuali pengguna secara eksplisit meminta jawabannya."
 )
@@ -40,7 +41,7 @@ PERSONAS: dict[str, dict[str, Any]] = {
     "natural": {
         "label": "Natural",
         "tagline": "kalem · santai · gen-Z banget",
-        "greeting": "hei, santai aja — aku AIE. lagi ngerjain soal apa? tanya pelan-pelan juga nggak apa-apa kok.",
+        "greeting": "hei, santai aja, aku AIE. lagi ngerjain soal apa? tanya pelan-pelan juga nggak apa-apa kok.",
         "system": (
             _COMMON
             + " Gaya bahasamu natural, calm, dan gen-Z banget: santai, hangat, pakai bahasa gaul ringan "
@@ -51,7 +52,7 @@ PERSONAS: dict[str, dict[str, Any]] = {
     "tegas": {
         "label": "Tegas",
         "tagline": "tajam · sarkas · tapi tetap apresiatif",
-        "greeting": "oh, kamu akhirnya datang juga. baik. tulis pertanyaanmu — yang jelas ya, jangan muter-muter.",
+        "greeting": "oh, kamu akhirnya datang juga. baik. tulis pertanyaanmu yang jelas ya, jangan muter-muter.",
         "system": (
             _COMMON
             + " Gaya bahasamu tegas, sarkas, dan tajam: celetukan pedas yang menusuk kebiasaan malas, "
@@ -177,10 +178,10 @@ def _explain_question(msg: str, context: dict[str, Any]) -> str | None:
         lines.append(f"{verdict} Jawaban benar: {answer}.{correct_text}")
     elif explicit and answer:
         opts = question.get("options") or {}
-        correct_text = f" — {_short(opts[answer], 160)}" if isinstance(opts, dict) and answer in opts else ""
+        correct_text = f": {_short(opts[answer], 160)}" if isinstance(opts, dict) and answer in opts else ""
         lines.append(f"Oke, langsung saja: jawaban benarnya {answer}{correct_text}.")
     elif answer:
-        hint = "belum kubuka kuncinya ya — kita pikir bareng."
+        hint = "belum kubuka kuncinya ya, kita pikir bareng."
         if question.get("topic"):
             hint += f" clue-nya ada di topik \"{_short(question['topic'], 80)}\": fokus ke kata kunci pada soal, lalu cocokkan satu per satu dengan pilihanmu."
         lines.append(hint)
@@ -192,7 +193,7 @@ def _explain_question(msg: str, context: dict[str, Any]) -> str | None:
     if trap and (revealed or explicit):
         lines.append(f"Jebakannya: {trap}")
     if chosen and answer and chosen != answer and (revealed or explicit):
-        lines.append("Pilihanmu kelewat masuk akal sih — memang itu fungsi jebakannya. Bagian yang bikin mirip biasanya ada di kata tepat sebelum bagian yang kosong.")
+        lines.append("Pilihanmu kelewat masuk akal sih, memang itu fungsi jebakannya. Bagian yang bikin mirip biasanya ada di kata tepat sebelum bagian yang kosong.")
     lines.append("Coba jawab dulu dengan suaramu sendiri: kenapa pilihan itu yang paling masuk akal menurutmu?")
     return "\n\n".join(lines)
 
@@ -228,11 +229,11 @@ def _check_sentence(msg: str) -> str | None:
             f"Kalimatmu: \"{_short(sentence, 400)}\"\n"
             "Dari 26 pola grammar lokal, aku tidak menemukan kesalahan di kalimat ini. "
             f"Versi yang kubaca: \"{corrected}\". "
-            "Catatan jujur: ini bukan penilaian pengucapan — hanya pola tulisannya."
+            "Catatan jujur: ini bukan penilaian pengucapan, hanya pola tulisannya."
         )
     lines = [f"Aku cek kalimat ini: \"{_short(sentence, 400)}\""]
     for block in blocks[:3]:
-        lines.append(f"• {block.get('fix', '')} — {block.get('why', '')}")
+        lines.append(f"• {block.get('fix', '')}: {block.get('why', '')}")
     if result.get("corrected"):
         lines.append(f"Hasil bacaan yang lebih rapi: \"{_short(result['corrected'], 400)}\"")
     lines.append("Coba tulis ulang versi rapinya sekali, biar nempel.")
@@ -247,18 +248,18 @@ _FAQ: list[tuple[tuple[str, ...], str]] = [
     (("practice", "rekam", "mic", "microphone", "tirukan", "ucapkan"),
      "Di tab Practice: pilih chunk, tekan rekam, tirukan bacaannya, lalu berhenti. OEL mengubah suaramu jadi teks, "
      "menandainya per kata (persis / beda / hilang / tambahan), dan bisa memberi koreksi lokal. "
-     "Kalau skornya aneh, biasanya karena mic jauh atau ruangan berisik — bukan selalu karena ucapanmu."),
+     "Kalau skornya aneh, biasanya karena mic jauh atau ruangan berisik, bukan selalu karena ucapanmu."),
     (("study", "kerjakan soal", "soal", "latihan soal"),
      "Di Study kamu bisa mengerjakan soal dari Learn 101 atau mengupload set TXT/JSON sendiri. "
      "Pilih jawaban, tekan 'Cek jawaban', lalu baca Why dan Trap-nya. Skor terbaik per set tersimpan otomatis saat kamu login."),
     (("learn", "dashboard", "leaderboard", "login", "akun", "daftar"),
      "Learn 101 adalah halaman /learn: login pakai akun default user/user, atau buat akun baru. "
-     "Di sana ada dashboard progres, 10 modul soal, dan leaderboard. Noshiro di rank 1 itu legenda by design — klik barisnya untuk lihat bio."),
+     "Di sana ada dashboard progres, 10 modul soal, dan leaderboard. Noshiro di rank 1 itu legenda by design. klik barisnya untuk lihat bio."),
     (("foto profil", "avatar", "gambar profil", "ganti foto"),
      "Hover foto profilmu di rail kiri halaman Learn 101, lalu pilih 'Ganti foto' (PNG/JPG/WEBP/GIF, maks 4 MB) atau 'Hapus' untuk kembali ke inisial."),
     (("settings", "pengaturan", "engine", "piper", "gtts", "whisper"),
      "Tab Settings mengatur engine suara, kecepatan & pitch baca, mikrofon, dan ukuran chunk. "
-     "Tombol AIE di header ini juga ada di semua halaman — geser panelnya dari kanan kapan pun kamu butuh bantuan."),
+     "Tombol AIE di header ini juga ada di semua halaman. geser panelnya dari kanan kapan pun kamu butuh bantuan."),
     (("lapor", "salah", "keliru", "issue", "github", "email"),
      "Kalau ada soal, kunci, atau penjelasan yang keliru: klik tombol titik tiga (⋯) di kartu Home, atau buka "
      "github.com/0xnhsec/OEL-Offline-English-Learning/issues, atau email 0xnsec@intigriti.me / 0xnhsec@proton.me. "
@@ -280,7 +281,7 @@ def _app_help(msg: str) -> str | None:
             return answer
     if any(k in low for k in ("cara pakai", "bagaimana pakai", "help", "bantuan", "fitur")):
         return (
-            "Aku bantu navigasi OEL ya: Home punya dua kartu — Learn 101 untuk latihan soal bergaya TOEFL, "
+            "Aku bantu navigasi OEL ya: Home punya dua kartu: Learn 101 untuk latihan soal bergaya TOEFL, "
             "dan Speaking & Listening untuk latihan suara (tab Listen dan Practice). "
             "Study untuk mengerjakan set soal, Settings untuk engine suara dan potongan teks. "
             "Kamu sekarang lagi di: {where}. Tanya aku soal yang lagi kamu kerjakan, minta cek kalimat, atau tanya 'cara rekam'."
@@ -291,8 +292,8 @@ def _app_help(msg: str) -> str | None:
 _TOPICS: list[tuple[tuple[str, ...], str]] = [
     (("subject-verb agreement", "subject verb", "kata kerja", "sva"),
      "Subject-verb agreement intinya: verb mengikuti HEAD subjeknya, bukan kata terdekat.\n"
-     "• The number of students IS increasing. — head-nya 'number' (tunggal), bukan 'students'.\n"
-     "• A number of students ARE protesting. — 'a number of' berarti 'banyak', jadi verb-nya jamak.\n"
+     "• The number of students IS increasing. Head-nya 'number' (tunggal), bukan 'students'.\n"
+     "• A number of students ARE protesting. 'A number of' berarti 'banyak', jadi verb-nya jamak.\n"
      "Latihan kilat: \"The quality of the books ___ good.\" (is/are?)"),
     (("article", "a/an", " the ", "kata sandang"),
      "Article: 'a/an' untuk benda tunggal yang belum spesifik, 'the' untuk yang sudah jelas/unik, dan tanpa article untuk umum/abstrak.\n"
@@ -302,17 +303,17 @@ _TOPICS: list[tuple[tuple[str, ...], str]] = [
      "Latihan: \"She is ___ honest teacher.\" (a/an/the?)"),
     (("tense", "present", "past tense", "future", "will", "going to"),
      "Tense itu soal waktu kejadian:\n"
-     "• Present: \"She studies every day.\" — rutinitas.\n"
-     "• Past: \"She studied yesterday.\" — sudah selesai. Ada kata waktu lampau (yesterday, ago) = pakai past.\n"
-     "• Future: \"She will study tomorrow\" / \"is going to study\" — akan datang; 'going to' lebih untuk rencana yang sudah diputuskan.\n"
+     "• Present: \"She studies every day.\" (rutinitas).\n"
+     "• Past: \"She studied yesterday.\" (sudah selesai). Ada kata waktu lampau (yesterday, ago) = pakai past.\n"
+     "• Future: \"She will study tomorrow\" / \"is going to study\" (akan datang); 'going to' lebih untuk rencana yang sudah diputuskan.\n"
      "Latihan: \"He ___ (buy) a bike last week.\""),
     (("part of speech", "parts of speech", "kata benda", "kata kerja"),
      "Parts of speech = kelas kata: noun (cat), verb (run), adjective (quick), adverb (quickly), pronoun (she), preposition (in/on), conjunction (and/but).\n"
      "Cara cepat mengenalinya: tanya fungsinya di kalimat, bukan arti terjemahannya.\n"
-     "Latihan: \"The quick brown fox jumps.\" — 'quick' dan 'brown' itu adjective karena menerangkan noun 'fox'."),
+     "Latihan: \"The quick brown fox jumps.\" 'Quick' dan 'brown' itu adjective karena menerangkan noun 'fox'."),
     (("clause", "klausa", "phrase", "frasa"),
      "Phrase tidak punya subjek + verb lengkap (\"in the morning\"). Clause punya keduanya (\"when the sun rises\").\n"
-     "Clause yang tidak bisa berdiri sendiri namanya dependent clause — dia butuh clause utama: \"I stayed home because it rained.\"\n"
+     "Clause yang tidak bisa berdiri sendiri namanya dependent clause. Dia butuh clause utama: \"I stayed home because it rained.\"\n"
      "Latihan: mana yang clause? \"after school\" atau \"after school ended\"?"),
     (("passive", "pasif"),
      "Passive voice: subjek menerima aksi, bukan melakukan. Rumusnya: be + past participle.\n"
@@ -333,26 +334,26 @@ def _topic_help(msg: str) -> str | None:
 _GREETING = re.compile(r"^(halo|hai|hello|hi|hey|pagi|siang|malam|assalamu)", re.I)
 
 _OPENERS: dict[str, list[str]] = {
-    "natural": ["oke, santai ya — aku bantu.", "pelan-pelan, kita kejar bareng.", "siap, dengerin baik-baik ya."],
+    "natural": ["oke, santai ya, aku bantu.", "pelan-pelan, kita kejar bareng.", "siap, dengerin baik-baik ya."],
     "tegas": ["dengarkan baik-baik.", "fokus. ini inti masalahnya:", "bagus, pertanyaan yang jelas. begini:"],
-    "unik": ["oh, pertanyaan bagus~ perhatikan ya.", "perhatikan baik-baik, sayang...", "ehem, sini AIE jelaskan — manis tapi tegas ya:"],
+    "unik": ["oh, pertanyaan bagus~ perhatikan ya.", "perhatikan baik-baik, sayang...", "ehem, sini AIE jelaskan, manis tapi tegas ya:"],
 }
 
 _CLOSERS: dict[str, list[str]] = {
     "natural": [
-        "nggak usah buru-buru, ulangi sekali lagi pelan-pelan — kamu bisa kok.",
+        "nggak usah buru-buru, ulangi sekali lagi pelan-pelan. kamu bisa kok.",
         "pelan-pelan aja, yang penting nyambung. lanjutkan?",
         "kalau belum nempel, tanya lagi soal bagian mana yang bikin bingung ya.",
     ],
     "tegas": [
         "Lihat? Kamu mampu kalau mau mikir. Kerjakan langkah itu sekarang, jangan cuma dibaca.",
-        "Itu dia. Usaha yang bener selalu kelihatan hasilnya — lanjutkan, jangan kendor.",
+        "Itu dia. Usaha yang bener selalu kelihatan hasilnya. Lanjutkan, jangan kendor.",
         "Bagus, ada progres. Sekarang tutup panel ini dan buktikan di soal berikutnya.",
     ],
     "unik": [
-        "Pintar. AIE bangga deh sama kamu — sekarang giliranmu membuktikannya di soal berikutnya ya.",
+        "Pintar. AIE bangga deh sama kamu. Sekarang giliranmu membuktikannya di soal berikutnya ya.",
         "See? Grammar is not that scary when someone explains it nicely. Coba lagi, one more time.",
-        "Class is over for this one — but honestly, going home without you just doesn't feel right. Balik lagi ke soalnya ya.",
+        "Class is over for this one, but honestly, going home without you just doesn't feel right. Balik lagi ke soalnya ya.",
     ],
 }
 
@@ -373,7 +374,7 @@ def local_reply(message: str, persona_key: str, context: dict[str, Any] | None) 
     where = ctx.get("viewLabel") or ctx.get("view") or ctx.get("page") or "halaman ini"
 
     if not msg:
-        body = "Tulis pertanyaanmu ya — soal yang lagi dikerjakan, satu kalimat Inggris yang mau dicek, atau tanya cara pakai OEL."
+        body = "Tulis pertanyaanmu ya: soal yang lagi dikerjakan, satu kalimat Inggris yang mau dicek, atau tanya cara pakai OEL."
         return _flavor(persona_key, body, success=False)
 
     if _GREETING.match(msg) and len(msg) < 40:
@@ -419,7 +420,7 @@ def local_reply(message: str, persona_key: str, context: dict[str, Any] | None) 
         return _flavor(persona_key, explained, success=False)
 
     body = (
-        "Hmm, yang itu belum ada di kamus offline-ku. Coba persempit pertanyaannya — misalnya:\n"
+        "Hmm, yang itu belum ada di kamus offline-ku. Coba persempit pertanyaannya, misalnya:\n"
         "• tempel satu kalimat Inggris, nanti kucek\n"
         "• tanya 'jelaskan soal ini' kalau lagi ngerjain soal\n"
         "• atau sebut topiknya: article, tense, subject-verb agreement\n"
@@ -487,7 +488,7 @@ def chat(message: str, persona: str | None = None, context: dict[str, Any] | Non
         except Exception as exc:  # noqa: BLE001 - jatuh ke mode lokal, beri tahu pengguna
             reply = local_reply(message, persona_key, ctx)
             return {
-                "reply": f"(API sedang bermasalah: {exc} — aku jawab pakai mode lokal dulu ya.)\n\n{reply}",
+                "reply": f"(API sedang bermasalah: {exc}. Aku jawab pakai mode lokal dulu ya.)\n\n{reply}",
                 "persona": persona_key,
                 "mode": "local",
             }
