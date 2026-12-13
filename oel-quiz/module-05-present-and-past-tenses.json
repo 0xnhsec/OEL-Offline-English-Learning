@@ -1,5 +1,5 @@
 {
-  "title": "Module 8: Present Tense and Past Tense",
+  "title": "Stage 5: Present and Past Tenses",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "C",
       "trap": "Dua kesalahan umum: 'don't' untuk subjek tunggal dan -s pada verb setelah does.",
-      "explanation": "Setelah does/doesn't, verb kembali ke base form: doesn't drink."
+      "explanation": "Setelah does/doesn't, verb kembali ke base form: doesn't drink.",
+      "module": 5
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "A",
       "trap": "'is boiling' terdengar seperti proses yang sedang terjadi.",
-      "explanation": "Fakta ilmiah/kebenaran umum memakai present simple (boils)."
+      "explanation": "Fakta ilmiah/kebenaran umum memakai present simple (boils).",
+      "module": 5
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "A",
       "trap": "Present simple 'write' terasa netral.",
-      "explanation": "'Right now' = sedang berlangsung = present continuous (am writing)."
+      "explanation": "'Right now' = sedang berlangsung = present continuous (am writing).",
+      "module": 5
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "C",
       "trap": "'have deleted' mengikuti pola bahasa Indonesia 'sudah menghapus'.",
-      "explanation": "'Yesterday' = waktu selesai = past simple (deleted), bukan present perfect."
+      "explanation": "'Yesterday' = waktu selesai = past simple (deleted), bukan present perfect.",
+      "module": 5
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "D",
       "trap": "'has gone' terdengar wajar untuk pengalaman perjalanan.",
-      "explanation": "Tahun spesifik di masa lalu = past simple (went)."
+      "explanation": "Tahun spesifik di masa lalu = past simple (went).",
+      "module": 5
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "D",
       "trap": "'written' juga bentuk dari 'write'.",
-      "explanation": "Past simple = wrote; past participle = written (dipakai dengan have/has/had)."
+      "explanation": "Past simple = wrote; past participle = written (dipakai dengan have/has/had).",
+      "module": 5
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "'broke' lebih sering terdengar.",
-      "explanation": "Past simple = broke; past participle (V3) = broken, dipakai dengan have/has/had."
+      "explanation": "Past simple = broke; past participle (V3) = broken, dipakai dengan have/has/had.",
+      "module": 5
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "A",
       "trap": "'Have' terdengar natural dalam pertanyaan.",
-      "explanation": "'yesterday' memerlukan past simple, jadi pertanyaan memakai Did + base form."
+      "explanation": "'yesterday' memerlukan past simple, jadi pertanyaan memakai Did + base form.",
+      "module": 5
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "D",
       "trap": "Aturan -y mudah terbalik.",
-      "explanation": "Konsonan + y berubah menjadi -ies (study -> studies); vokal + y cukup -s (play -> plays)."
+      "explanation": "Konsonan + y berubah menjadi -ies (study -> studies); vokal + y cukup -s (play -> plays).",
+      "module": 5
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "B",
       "trap": "Ejaan sederhana tapi sering salah.",
-      "explanation": "Pola CVC (konsonan-vokal-konsonan) pada suku kata tekan menggandakan konsonan akhir: stopped."
+      "explanation": "Pola CVC (konsonan-vokal-konsonan) pada suku kata tekan menggandakan konsonan akhir: stopped.",
+      "module": 5
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "C",
       "trap": "'since' menggoda present simple.",
-      "explanation": "Present perfect dengan since."
+      "explanation": "Present perfect dengan since.",
+      "module": 5
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "B",
       "trap": "'for' dikira penanda past simple.",
-      "explanation": "Aksi dimulai di masa lalu dan masih berlangsung = present perfect (has worked)."
+      "explanation": "Aksi dimulai di masa lalu dan masih berlangsung = present perfect (has worked).",
+      "module": 5
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "D",
       "trap": "'already' bisa dipakai dengan past simple, jadi 'did' menggoda.",
-      "explanation": "Present perfect = have/has + V3. 'They' = have."
+      "explanation": "Present perfect = have/has + V3. 'They' = have.",
+      "module": 5
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "A",
       "trap": "Dua kejadian lampau mudah ditulis past simple semua.",
-      "explanation": "Aksi panjang yang terganggu aksi pendek = past continuous (was testing)."
+      "explanation": "Aksi panjang yang terganggu aksi pendek = past continuous (was testing).",
+      "module": 5
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "D",
       "trap": "'have been waiting' terdengar natural di percakapan.",
-      "explanation": "Aksi panjang yang sudah berlangsung sebelum titik lampau ('when she called') = past perfect continuous (had been waiting)."
+      "explanation": "Aksi panjang yang sudah berlangsung sebelum titik lampau ('when she called') = past perfect continuous (had been waiting).",
+      "module": 5
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "C",
       "trap": "'before', 'since', 'for' semuanya kata waktu.",
-      "explanation": "'ago' dipakai setelah durasi untuk menghitung mundur dari sekarang, dengan past simple."
+      "explanation": "'ago' dipakai setelah durasi untuk menghitung mundur dari sekarang, dengan past simple.",
+      "module": 5
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "A",
       "trap": "'have seen' + yesterday terasa wajar bagi penutur Indonesia ('sudah melihat kemarin').",
-      "explanation": "Waktu spesifik yang sudah selesai (yesterday) = past simple, bukan present perfect."
+      "explanation": "Waktu spesifik yang sudah selesai (yesterday) = past simple, bukan present perfect.",
+      "module": 5
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "D",
       "trap": "Dua aksi lampau mudah ditulis past simple semua.",
-      "explanation": "Aksi yang sedang berlangsung lalu terpotong = past continuous (was watching)."
+      "explanation": "Aksi yang sedang berlangsung lalu terpotong = past continuous (was watching).",
+      "module": 5
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "B",
       "trap": "'use to' tanpa -d sering ditulis.",
-      "explanation": "Kebiasaan masa lalu yang sudah berhenti = used to + base form."
+      "explanation": "Kebiasaan masa lalu yang sudah berhenti = used to + base form.",
+      "module": 5
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "B",
       "trap": "'didn't see' terdengar natural karena 'last week'.",
-      "explanation": "'since' menuntut present perfect: haven't + V3."
+      "explanation": "'since' menuntut present perfect: haven't + V3.",
+      "module": 5
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "A",
       "trap": "Semua opsi adalah keterangan waktu, tapi hanya satu yang terhubung ke sekarang.",
-      "explanation": "'so far' = sampai saat ini, pasangan present perfect. yesterday, last night, in 2020 = waktu selesai, pasangan past simple."
+      "explanation": "'so far' = sampai saat ini, pasangan present perfect. yesterday, last night, in 2020 = waktu selesai, pasangan past simple.",
+      "module": 5
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "A",
       "trap": "'up to now' dan 'yet' terdengar seperti keterangan waktu biasa.",
-      "explanation": "'last night' = titik waktu yang sudah selesai. 'so far', 'yet', 'up to now' mengarah ke sekarang."
+      "explanation": "'last night' = titik waktu yang sudah selesai. 'so far', 'yet', 'up to now' mengarah ke sekarang.",
+      "module": 5
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "B",
       "trap": "Past simple juga menyebut kehilangan.",
-      "explanation": "Present perfect menekankan hasil yang masih terasa sekarang. 'last week' menutup kejadian di masa lalu."
+      "explanation": "Present perfect menekankan hasil yang masih terasa sekarang. 'last week' menutup kejadian di masa lalu.",
+      "module": 5
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "C",
       "trap": "'works' atau 'has worked' mengabaikan penanda waktu lampau.",
-      "explanation": "Titik waktu spesifik di masa lalu saat aksi berlangsung = past continuous (was working)."
+      "explanation": "Titik waktu spesifik di masa lalu saat aksi berlangsung = past continuous (was working).",
+      "module": 5
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "C",
       "trap": "'is working ... since' terdengar benar karena memakai continuous.",
-      "explanation": "Aksi dimulai di masa lalu dan berlanjut: has/have been + V-ing, dengan since + titik awal."
+      "explanation": "Aksi dimulai di masa lalu dan berlanjut: has/have been + V-ing, dengan since + titik awal.",
+      "module": 5
     }
   ]
 }

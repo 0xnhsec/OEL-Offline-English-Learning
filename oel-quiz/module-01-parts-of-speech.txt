@@ -1,4 +1,4 @@
-MODULE 1: PARTS OF SPEECH
+STAGE 1: PARTS OF SPEECH
 Choose the best answer (A-D).
 
 1. [Parts of Speech | easy]
@@ -177,7 +177,7 @@ Which sentence uses 'that' as a pronoun, not a conjunction?
    D. He said that it works.
 
 ==================================================
-ANSWER KEY
+ANSWER KEY (jangan dilihat sebelum menjawab)
 ==================================================
 
 1. A

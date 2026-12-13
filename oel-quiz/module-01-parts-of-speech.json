@@ -1,5 +1,5 @@
 {
-  "title": "Module 1: Parts of Speech",
+  "title": "Stage 1: Parts of Speech",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "A",
       "trap": "'quickly' terasa seperti kata aksi.",
-      "explanation": "Verb menyatakan aksi/keadaan; 'reported' adalah aksi. 'quickly' adverb, sisanya noun."
+      "explanation": "Verb menyatakan aksi/keadaan; 'reported' adalah aksi. 'quickly' adverb, sisanya noun.",
+      "module": 1
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "A",
       "trap": "'is' terlihat seperti penghubung.",
-      "explanation": "Preposition menghubungkan noun dengan kata lain dan menunjukkan relasi (tempat). 'inside the folder'."
+      "explanation": "Preposition menghubungkan noun dengan kata lain dan menunjukkan relasi (tempat). 'inside the folder'.",
+      "module": 1
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "B",
       "trap": "'server' dikira modifier karena dekat dengan 'secure'.",
-      "explanation": "Adjective menerangkan noun: 'secure' menerangkan 'server'."
+      "explanation": "Adjective menerangkan noun: 'secure' menerangkan 'server'.",
+      "module": 1
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "C",
       "trap": "'Budi' adalah pengganti orang, tapi itu nama (noun).",
-      "explanation": "Pronoun = kata pengganti noun. 'me' menggantikan si pembicara."
+      "explanation": "Pronoun = kata pengganti noun. 'me' menggantikan si pembicara.",
+      "module": 1
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "D",
       "trap": "'wrong' berupa emosi/penilaian.",
-      "explanation": "Interjection mengungkapkan reaksi spontan dan berdiri sendiri: 'Oops'."
+      "explanation": "Interjection mengungkapkan reaksi spontan dan berdiri sendiri: 'Oops'.",
+      "module": 1
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "C",
       "trap": "'is' bukan aksi, jadi dikira bukan verb.",
-      "explanation": "Verb bisa menyatakan keadaan (linking/be verb), bukan hanya aksi."
+      "explanation": "Verb bisa menyatakan keadaan (linking/be verb), bukan hanya aksi.",
+      "module": 1
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "'because' menghubungkan, jadi dikira preposition.",
-      "explanation": "'under' menunjukkan relasi posisi. 'because' = conjunction, 'quickly' = adverb, 'sing' = verb."
+      "explanation": "'under' menunjukkan relasi posisi. 'because' = conjunction, 'quickly' = adverb, 'sing' = verb.",
+      "module": 1
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "D",
       "trap": "'light' sering dipakai sebagai adjective.",
-      "explanation": "Setelah 'the' posisinya noun (HEAD). Kelas kata ditentukan fungsi, bukan bentuk."
+      "explanation": "Setelah 'the' posisinya noun (HEAD). Kelas kata ditentukan fungsi, bukan bentuk.",
+      "module": 1
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "A",
       "trap": "'fast' lebih sering adjective ('a fast car').",
-      "explanation": "Di sini 'fast' menerangkan verb 'types' = adverb (flat adverb)."
+      "explanation": "Di sini 'fast' menerangkan verb 'types' = adverb (flat adverb).",
+      "module": 1
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "C",
       "trap": "'before' sering preposition.",
-      "explanation": "Di sini diikuti klausa (you deploy), jadi subordinating conjunction."
+      "explanation": "Di sini diikuti klausa (you deploy), jadi subordinating conjunction.",
+      "module": 1
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "B",
       "trap": "Pola sama dengan soal sebelumnya, tapi diikuti noun.",
-      "explanation": "Diikuti noun ('deployment') = preposition."
+      "explanation": "Diikuti noun ('deployment') = preposition.",
+      "module": 1
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "B",
       "trap": "'effectively' terasa umum.",
-      "explanation": "Sebelum noun 'approach' butuh adjective: effective."
+      "explanation": "Sebelum noun 'approach' butuh adjective: effective.",
+      "module": 1
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "C",
       "trap": "'confident' terlihat mirip adjective yang pas.",
-      "explanation": "Menerangkan verb 'answered' = adverb: confidently."
+      "explanation": "Menerangkan verb 'answered' = adverb: confidently.",
+      "module": 1
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "B",
       "trap": "Kata dasar 'information' sudah noun.",
-      "explanation": "Setelah 'Please' butuh verb bentuk dasar: inform."
+      "explanation": "Setelah 'Please' butuh verb bentuk dasar: inform.",
+      "module": 1
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "B",
       "trap": "'analyze' adalah kata dasar yang diberikan.",
-      "explanation": "Setelah 'the' dan sebelum 'of' butuh noun: analysis."
+      "explanation": "Setelah 'the' dan sebelum 'of' butuh noun: analysis.",
+      "module": 1
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "D",
       "trap": "'They' dikira noun karena jadi subjek.",
-      "explanation": "'honesty' (akhiran -ty) adalah noun abstrak. 'They' = pronoun."
+      "explanation": "'honesty' (akhiran -ty) adalah noun abstrak. 'They' = pronoun.",
+      "module": 1
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "D",
       "trap": "Semua tampak 'berakhiran umum'.",
-      "explanation": "-ment membentuk noun. -ly = adverb, -ive = adjective, -ize = verb."
+      "explanation": "-ment membentuk noun. -ly = adverb, -ive = adjective, -ize = verb.",
+      "module": 1
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "B",
       "trap": "'round' sering adjective ('a round table').",
-      "explanation": "Diikuti noun phrase 'the corner' dan menunjukkan arah = preposition."
+      "explanation": "Diikuti noun phrase 'the corner' dan menunjukkan arah = preposition.",
+      "module": 1
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "D",
       "trap": "Bentuk sama menutupi perbedaan fungsi.",
-      "explanation": "Setelah 'will' = verb; setelah 'The' = noun."
+      "explanation": "Setelah 'will' = verb; setelah 'The' = noun.",
+      "module": 1
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "C",
       "trap": "'well' paling sering adverb.",
-      "explanation": "Setelah linking verb 'feel', 'well' = adjective (sehat). 'sings well' adverb; 'The well' noun; 'Well,' interjection."
+      "explanation": "Setelah linking verb 'feel', 'well' = adjective (sehat). 'sings well' adverb; 'The well' noun; 'Well,' interjection.",
+      "module": 1
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "C",
       "trap": "'that' sering pronoun/penunjuk.",
-      "explanation": "Di sini 'that' menghubungkan 'I know' dengan klausa 'she is right'."
+      "explanation": "Di sini 'that' menghubungkan 'I know' dengan klausa 'she is right'.",
+      "module": 1
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "A",
       "trap": "'because' dikira coordinating conjunction.",
-      "explanation": "'beside' = preposition, 'and' = coordinating conjunction. 'because' = subordinating."
+      "explanation": "'beside' = preposition, 'and' = coordinating conjunction. 'because' = subordinating.",
+      "module": 1
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "A",
       "trap": "'very' juga ada di opsi lain.",
-      "explanation": "'very' menerangkan 'carefully' (adverb). Di opsi lain 'very' menerangkan adjective 'fast'."
+      "explanation": "'very' menerangkan 'carefully' (adverb). Di opsi lain 'very' menerangkan adjective 'fast'.",
+      "module": 1
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "D",
       "trap": "Berakhiran -ing, jadi dikira verb.",
-      "explanation": "Gerund memakai bentuk verb tetapi berfungsi sebagai noun (subjek)."
+      "explanation": "Gerund memakai bentuk verb tetapi berfungsi sebagai noun (subjek).",
+      "module": 1
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "B",
       "trap": "Di tiga opsi lain 'that' juga muncul, jadi sulit membedakan.",
-      "explanation": "Pronoun menggantikan noun dan berdiri sendiri sebagai subjek ('That'). Di opsi lain 'that' menghubungkan ke klausa = conjunction."
+      "explanation": "Pronoun menggantikan noun dan berdiri sendiri sebagai subjek ('That'). Di opsi lain 'that' menghubungkan ke klausa = conjunction.",
+      "module": 1
     }
   ]
 }

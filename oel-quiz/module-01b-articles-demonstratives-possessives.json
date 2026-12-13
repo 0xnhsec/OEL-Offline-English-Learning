@@ -1,5 +1,5 @@
 {
-  "title": "Module 5: Articles, Demonstratives, Possessives, Quantifiers",
+  "title": "Stage 1 (lanjutan): Articles, Demonstratives, Possessives, Quantifiers",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "A",
       "trap": "'hour' diawali huruf h (konsonan).",
-      "explanation": "Pilih a/an berdasarkan BUNYI: /aur/ vokal, jadi 'an'."
+      "explanation": "Pilih a/an berdasarkan BUNYI: /aur/ vokal, jadi 'an'.",
+      "module": 1
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "C",
       "trap": "'university' diawali huruf vokal.",
-      "explanation": "Bunyi /ju:/ konsonan, jadi 'a'."
+      "explanation": "Bunyi /ju:/ konsonan, jadi 'a'.",
+      "module": 1
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "A",
       "trap": "Beberapa orang tidak yakin soal bunyi awal 'en-'.",
-      "explanation": "'engineer' dibunyikan dengan vokal, jadi 'an'. Aturan berdasarkan bunyi, bukan huruf."
+      "explanation": "'engineer' dibunyikan dengan vokal, jadi 'an'. Aturan berdasarkan bunyi, bukan huruf.",
+      "module": 1
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "D",
       "trap": "'bug' masih kata yang sama.",
-      "explanation": "Sudah disebut = spesifik = 'the'."
+      "explanation": "Sudah disebut = spesifik = 'the'.",
+      "module": 1
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "D",
       "trap": "'servers' tampak plural.",
-      "explanation": "Jauh + jamak = those."
+      "explanation": "Jauh + jamak = those.",
+      "module": 1
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "C",
       "trap": "Semua quantifier terdengar akrab.",
-      "explanation": "'files' countable plural = many. much untuk uncountable."
+      "explanation": "'files' countable plural = many. much untuk uncountable.",
+      "module": 1
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "D",
       "trap": "'time' tampak seperti hitungan jam.",
-      "explanation": "'time' di sini uncountable = much."
+      "explanation": "'time' di sini uncountable = much.",
+      "module": 1
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "A",
       "trap": "Semua opsi adalah noun biasa dan terlihat sama.",
-      "explanation": "Information tidak punya bentuk jamak dan tidak bisa dihitung langsung."
+      "explanation": "Information tidak punya bentuk jamak dan tidak bisa dihitung langsung.",
+      "module": 1
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "B",
       "trap": "Terdengar natural dengan 'the'.",
-      "explanation": "Noun uncountable umum = tanpa artikel."
+      "explanation": "Noun uncountable umum = tanpa artikel.",
+      "module": 1
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "A",
       "trap": "'headphones' dikira tunggal.",
-      "explanation": "Dekat + jamak = these."
+      "explanation": "Dekat + jamak = these.",
+      "module": 1
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "D",
       "trap": "'my' dikira possessive.",
-      "explanation": "Possessive pronoun berdiri sendiri."
+      "explanation": "Possessive pronoun berdiri sendiri.",
+      "module": 1
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "B",
       "trap": "it's lebih sering ditemui.",
-      "explanation": "'its' = possessive determiner; it's = it is."
+      "explanation": "'its' = possessive determiner; it's = it is.",
+      "module": 1
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "C",
       "trap": "'theirs' dikira possessive.",
-      "explanation": "Sebelum noun butuh determiner: their."
+      "explanation": "Sebelum noun butuh determiner: their.",
+      "module": 1
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "B",
       "trap": "'our' dikira possessive.",
-      "explanation": "Tanpa noun = pronoun: ours."
+      "explanation": "Tanpa noun = pronoun: ours.",
+      "module": 1
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "B",
       "trap": "Letak apostrof.",
-      "explanation": "Plural -s: apostrof setelah s."
+      "explanation": "Plural -s: apostrof setelah s.",
+      "module": 1
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "D",
       "trap": "'a little' terdengar natural.",
-      "explanation": "'little' = hampir tidak ada (negatif)."
+      "explanation": "'little' = hampir tidak ada (negatif).",
+      "module": 1
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "B",
       "trap": "Pasangan soal sebelumnya.",
-      "explanation": "'a little' = cukup/ada sedikit (positif)."
+      "explanation": "'a little' = cukup/ada sedikit (positif).",
+      "module": 1
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "D",
       "trap": "'Each' dikira butuh jamak.",
-      "explanation": "Each + noun tunggal."
+      "explanation": "Each + noun tunggal.",
+      "module": 1
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "C",
       "trap": "'some' terdengar natural.",
-      "explanation": "Kalimat negatif + uncountable = any."
+      "explanation": "Kalimat negatif + uncountable = any.",
+      "module": 1
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "A",
       "trap": "'advice' dikira countable.",
-      "explanation": "Advice uncountable."
+      "explanation": "Advice uncountable.",
+      "module": 1
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "A",
       "trap": "Singular/plural.",
-      "explanation": "Both + plural noun + verb plural."
+      "explanation": "Both + plural noun + verb plural.",
+      "module": 1
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "B",
       "trap": "'a little' dan 'much' terdengar akrab walau salah untuk noun yang dihitung.",
-      "explanation": "'questions' countable plural, jadi a few. 'a little' dan 'much' hanya untuk uncountable."
+      "explanation": "'questions' countable plural, jadi a few. 'a little' dan 'much' hanya untuk uncountable.",
+      "module": 1
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "B",
       "trap": "'other' tampak natural.",
-      "explanation": "'others' = pronoun jamak berdiri sendiri."
+      "explanation": "'others' = pronoun jamak berdiri sendiri.",
+      "module": 1
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "B",
       "trap": "Susunan determiner.",
-      "explanation": "'All' + the + plural."
+      "explanation": "'All' + the + plural.",
+      "module": 1
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "A",
       "trap": "'servers' tepat sebelum verb.",
-      "explanation": "Each + singular verb."
+      "explanation": "Each + singular verb.",
+      "module": 1
     }
   ]
 }

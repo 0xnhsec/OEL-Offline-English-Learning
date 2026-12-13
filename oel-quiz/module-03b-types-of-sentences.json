@@ -1,5 +1,5 @@
 {
-  "title": "Module 7: Types of Sentences",
+  "title": "Stage 3 (lanjutan): Types of Sentences",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "D",
       "trap": "Semua opsi pendek, jadi panjang kalimat tidak membantu.",
-      "explanation": "Simple = satu independent clause. Tiga opsi lain punya dua klausa (compound atau complex)."
+      "explanation": "Simple = satu independent clause. Tiga opsi lain punya dua klausa (compound atau complex).",
+      "module": 3
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "D",
       "trap": "'and' memicu jawaban compound.",
-      "explanation": "'and' di sini menghubungkan dua verb dengan SATU subjek ('She'), jadi hanya satu klausa = simple."
+      "explanation": "'and' di sini menghubungkan dua verb dengan SATU subjek ('She'), jadi hanya satu klausa = simple.",
+      "module": 3
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "B",
       "trap": "Koma dan dua bagian kalimat membuatnya terlihat compound.",
-      "explanation": "'Although the test was hard' = dependent clause; 'I passed' = independent. Satu + satu = complex."
+      "explanation": "'Although the test was hard' = dependent clause; 'I passed' = independent. Satu + satu = complex.",
+      "module": 3
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "B",
       "trap": "Tidak ada koma, jadi dikira kalimat sederhana.",
-      "explanation": "'because it rained' = dependent clause (subordinator 'because'), jadi complex."
+      "explanation": "'because it rained' = dependent clause (subordinator 'because'), jadi complex.",
+      "module": 3
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "B",
       "trap": "Mirip dengan definisi complex.",
-      "explanation": "Compound = dua atau lebih independent clause. Complex = independent + dependent."
+      "explanation": "Compound = dua atau lebih independent clause. Complex = independent + dependent.",
+      "module": 3
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "C",
       "trap": "'Complex' dikira berarti 'rumit/panjang'.",
-      "explanation": "Complex = satu independent clause + minimal satu dependent clause."
+      "explanation": "Complex = satu independent clause + minimal satu dependent clause.",
+      "module": 3
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "Ada 'and' + koma, jadi dikira hanya compound.",
-      "explanation": "Dua independent clause (she passed; her teacher congratulated her) + satu dependent (Because she studied hard)."
+      "explanation": "Dua independent clause (she passed; her teacher congratulated her) + satu dependent (Because she studied hard).",
+      "module": 3
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "C",
       "trap": "Tidak ada subordinator tradisional.",
-      "explanation": "'that crashed the server' adjective clause."
+      "explanation": "'that crashed the server' adjective clause.",
+      "module": 3
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "B",
       "trap": "'so' terdengar paling umum.",
-      "explanation": "'for' = alasan (formal, tulisan). Klausa setelahnya menjelaskan penyebab klausa pertama."
+      "explanation": "'for' = alasan (formal, tulisan). Klausa setelahnya menjelaskan penyebab klausa pertama.",
+      "module": 3
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "D",
       "trap": "Opsi 'Because...' juga satu kalimat yang rapi.",
-      "explanation": "Compound memakai FANBOYS ('so'). 'Because...' menghasilkan complex."
+      "explanation": "Compound memakai FANBOYS ('so'). 'Because...' menghasilkan complex.",
+      "module": 3
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "B",
       "trap": "Opsi 'and' maknanya sama.",
-      "explanation": "Complex butuh subordinator ('After'). 'and' menghasilkan compound."
+      "explanation": "Complex butuh subordinator ('After'). 'and' menghasilkan compound.",
+      "module": 3
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "B",
       "trap": "'and' muncul di dua opsi lain, jadi mudah tertukar.",
-      "explanation": "'tea and coffee' hanya menghubungkan dua noun; tidak ada dua klausa."
+      "explanation": "'tea and coffee' hanya menghubungkan dua noun; tidak ada dua klausa.",
+      "module": 3
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "D",
       "trap": "Koma sebelum 'and' terlihat rapi.",
-      "explanation": "Koma sebelum FANBOYS hanya untuk klausa lengkap. 'started the scan' tidak punya subjek sendiri, jadi komanya berlebih."
+      "explanation": "Koma sebelum FANBOYS hanya untuk klausa lengkap. 'started the scan' tidak punya subjek sendiri, jadi komanya berlebih.",
+      "module": 3
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "A",
       "trap": "Letak koma terlihat sepele, padahal posisinya yang salah di tiga opsi lain.",
-      "explanation": "Koma ditaruh SEBELUM 'so' karena 'so' menghubungkan dua independent clause."
+      "explanation": "Koma ditaruh SEBELUM 'so' karena 'so' menghubungkan dua independent clause.",
+      "module": 3
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "C",
       "trap": "'Either' dikira subordinator.",
-      "explanation": "Dua independent clause dihubungkan 'or' (FANBOYS) = compound."
+      "explanation": "Dua independent clause dihubungkan 'or' (FANBOYS) = compound.",
+      "module": 3
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "C",
       "trap": "'nor' dikira FANBOYS yang pasti menandakan compound.",
-      "explanation": "Di sini 'nor' menghubungkan dua noun, bukan dua klausa. Hanya satu verb ('mentioned') = simple."
+      "explanation": "Di sini 'nor' menghubungkan dua noun, bukan dua klausa. Hanya satu verb ('mentioned') = simple.",
+      "module": 3
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "A",
       "trap": "'she finished the report' juga punya subjek + verb.",
-      "explanation": "Subordinator 'Although' membuat 'Although she was tired' dependent."
+      "explanation": "Subordinator 'Although' membuat 'Although she was tired' dependent.",
+      "module": 3
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "A",
       "trap": "Dependent clause ikut dihitung sehingga jawabannya 3.",
-      "explanation": "Independent: 'we kept working' dan 'they joined us'. 'Although it was late' dependent."
+      "explanation": "Independent: 'we kept working' dan 'they joined us'. 'Although it was late' dependent.",
+      "module": 3
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "A",
       "trap": "Kalimat panjang dengan banyak frasa terasa kompleks.",
-      "explanation": "Panjang bukan ukuran; hanya satu subjek + satu finite verb ('found') = simple."
+      "explanation": "Panjang bukan ukuran; hanya satu subjek + satu finite verb ('found') = simple.",
+      "module": 3
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "D",
       "trap": "'because I worked' tersembunyi di akhir kalimat.",
-      "explanation": "Dua independent (I wanted...; I had no time...) + satu dependent (because I worked) = compound-complex."
+      "explanation": "Dua independent (I wanted...; I had no time...) + satu dependent (because I worked) = compound-complex.",
+      "module": 3
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "A",
       "trap": "Bentuk pertanyaan membuat orang mengira kalimat sederhana.",
-      "explanation": "'where she parked' = noun clause (objek 'know'), jadi ada independent + dependent = complex."
+      "explanation": "'where she parked' = noun clause (objek 'know'), jadi ada independent + dependent = complex.",
+      "module": 3
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "C",
       "trap": "Semua opsi melengkapi kalimat secara makna.",
-      "explanation": "Hanya 'because the config was wrong' menambahkan dependent clause, sehingga hasilnya compound-complex."
+      "explanation": "Hanya 'because the config was wrong' menambahkan dependent clause, sehingga hasilnya compound-complex.",
+      "module": 3
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "B",
       "trap": "Dua verb dikira dua klausa.",
-      "explanation": "Klausa dihitung dari subjek + finite verb yang berpasangan; satu subjek, banyak verb tetap satu klausa = simple."
+      "explanation": "Klausa dihitung dari subjek + finite verb yang berpasangan; satu subjek, banyak verb tetap satu klausa = simple.",
+      "module": 3
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "C",
       "trap": "Tidak ada tanda baca sama sekali, jadi sering dikira cuma 'kalimat panjang'.",
-      "explanation": "Fused sentence = dua independent clause menempel tanpa koma atau penghubung."
+      "explanation": "Fused sentence = dua independent clause menempel tanpa koma atau penghubung.",
+      "module": 3
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "B",
       "trap": "Pola 'meskipun... tetapi...' terasa natural bagi penutur Indonesia.",
-      "explanation": "Although sudah menandai kontras, jadi 'but' tidak boleh dipakai bersamanya. Satu hubungan, satu penghubung."
+      "explanation": "Although sudah menandai kontras, jadi 'but' tidak boleh dipakai bersamanya. Satu hubungan, satu penghubung.",
+      "module": 3
     }
   ]
 }

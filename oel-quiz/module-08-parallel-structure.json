@@ -1,0 +1,327 @@
+{
+  "title": "Stage 8: Parallel Structure",
+  "language": "en",
+  "total": 20,
+  "questions": [
+    {
+      "id": 1,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "She enjoys reading, swimming, and ___.",
+      "options": {
+        "A": "riding a bike",
+        "B": "to ride a bike",
+        "C": "rides a bike",
+        "D": "rode a bike"
+      },
+      "answer": "A",
+      "trap": "'to ride' adalah infinitive; bentuknya tidak sejajar dengan dua item sebelumnya.",
+      "explanation": "Setelah 'enjoys', semua item harus gerund yang paralel: reading, swimming, riding."
+    },
+    {
+      "id": 2,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "The hotel room was both clean and ___.",
+      "options": {
+        "A": "tidily",
+        "B": "tidy",
+        "C": "tidiness",
+        "D": "to tidy"
+      },
+      "answer": "B",
+      "trap": "'tidily' adalah adverb, tidak bisa menerangkan kata benda 'room' di pola ini.",
+      "explanation": "Setelah 'both', kedua item sejajar: adjective + adjective (clean and tidy)."
+    },
+    {
+      "id": 3,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "Either Ana or her friends ___ coming to the party tonight.",
+      "options": {
+        "A": "is",
+        "B": "was",
+        "C": "are",
+        "D": "has"
+      },
+      "answer": "C",
+      "trap": "'is' mengikuti subjek pertama (Ana) yang jauh dari verb; itu jebakan klasik either/or.",
+      "explanation": "Pada either/or, verb mengikuti subjek terdekat: 'friends' jamak, jadi 'are'."
+    },
+    {
+      "id": 4,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "He is not only smart but also ___.",
+      "options": {
+        "A": "hardwork",
+        "B": "he works hard",
+        "C": "work hard",
+        "D": "hardworking"
+      },
+      "answer": "D",
+      "trap": "'he works hard' adalah clause penuh, bukan adjective.",
+      "explanation": "'not only ... but also' menuntut bentuk sejajar: adjective smart sejajar adjective hardworking."
+    },
+    {
+      "id": 5,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "He wants to study, to practice, and ___ every day.",
+      "options": {
+        "A": "to improve",
+        "B": "improving",
+        "C": "improves",
+        "D": "improved"
+      },
+      "answer": "A",
+      "trap": "'improving' adalah gerund; campur infinitive dan gerund dalam satu daftar merusak paralelisme.",
+      "explanation": "Rangkaian infinitive harus sejajar: to study, to practice, to improve."
+    },
+    {
+      "id": 6,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "Neither the teacher nor the students ___ in the classroom.",
+      "options": {
+        "A": "was",
+        "B": "were",
+        "C": "is being",
+        "D": "has"
+      },
+      "answer": "B",
+      "trap": "'was' mengikuti 'teacher' yang jauh; pola neither/nor selalu ke subjek kedua.",
+      "explanation": "Neither/nor: verb mengikuti subjek terdekat ('students' jamak) dan waktu lampau dari konteks implied 'were'."
+    },
+    {
+      "id": 7,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "She bought pens, notebooks, and ___.",
+      "options": {
+        "A": "ruler",
+        "B": "to rule",
+        "C": "rulers",
+        "D": "ruled"
+      },
+      "answer": "C",
+      "trap": "'ruler' tunggal merusak pola jamak daftar belanjaan.",
+      "explanation": "Tiga kata benda jamak sejajar: pens, notebooks, rulers."
+    },
+    {
+      "id": 8,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "Reading, writing, and ___ are useful skills for students.",
+      "options": {
+        "A": "to listen",
+        "B": "listens",
+        "C": "listened",
+        "D": "listening"
+      },
+      "answer": "D",
+      "trap": "'to listen' infinitive tidak sejajar dengan dua gerund sebelumnya.",
+      "explanation": "Subjek majemuk gerund sejajar satu sama lain dan verb bantuannya jamak: are."
+    },
+    {
+      "id": 9,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "Choose the correctly balanced sentence.",
+      "options": {
+        "A": "The jacket is both warm and waterproof.",
+        "B": "The jacket is both warm and it is waterproof.",
+        "C": "The jacket is warm both and waterproof.",
+        "D": "Both warm and waterproof is the jacket entirely."
+      },
+      "answer": "A",
+      "trap": "Opsi B menyisipkan clause penuh, sehingga keseimbangan 'both/and' rusak.",
+      "explanation": "Kedua adjective ('warm', 'waterproof') berada di posisi sejajar setelah 'both ... and'."
+    },
+    {
+      "id": 10,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "Yesterday, he cooked dinner, cleaned the kitchen, and ___ the floor.",
+      "options": {
+        "A": "mops",
+        "B": "mopped",
+        "C": "mopping",
+        "D": "to mop"
+      },
+      "answer": "B",
+      "trap": "'mops' present tense tiba-tiba muncul di tengah rangkaian lampau.",
+      "explanation": "Rangkaian verb lampau sejajar: cooked, cleaned, mopped."
+    },
+    {
+      "id": 11,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "hard",
+      "question": "She is taller than ___.",
+      "options": {
+        "A": "to her brother",
+        "B": "than her brother is taller",
+        "C": "her brother",
+        "D": "as her brother"
+      },
+      "answer": "C",
+      "trap": "'than her brother is taller' berlebihan dan mengulang comparative.",
+      "explanation": "Setelah than, frasa benda sejajar dengan 'she': taller than her brother (bandingkan orang ke orang)."
+    },
+    {
+      "id": 12,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "You should rest, drink plenty of water, and ___ a break.",
+      "options": {
+        "A": "taking",
+        "B": "to take",
+        "C": "takes",
+        "D": "take"
+      },
+      "answer": "D",
+      "trap": "'taking' gerund tidak bisa langsung mengikuti modal 'should' dalam daftar ini.",
+      "explanation": "Setelah modal 'should', semua verb dalam daftar memakai base form: rest, drink, take."
+    },
+    {
+      "id": 13,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "I am interested in reading, writing, and ___.",
+      "options": {
+        "A": "photography",
+        "B": "photograph",
+        "C": "to photograph",
+        "D": "photographs"
+      },
+      "answer": "A",
+      "trap": "'to photograph' infinitive tidak sejajar setelah preposisi 'in'.",
+      "explanation": "Setelah 'in', ketiga item adalah hobi berbentuk noun/gerund: reading, writing, photography."
+    },
+    {
+      "id": 14,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "The answer was not wrong but ___.",
+      "options": {
+        "A": "incompletely",
+        "B": "incomplete",
+        "C": "to complete",
+        "D": "completeness"
+      },
+      "answer": "B",
+      "trap": "'incompletely' adverb tidak bisa menjadi komplemen subjek 'answer'.",
+      "explanation": "'not wrong but ___' menuntut adjective sejajar: wrong dan incomplete."
+    },
+    {
+      "id": 15,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "First, she analyzes the data. Second, she writes a draft. Third, she ___ it carefully.",
+      "options": {
+        "A": "revising",
+        "B": "revise",
+        "C": "revises",
+        "D": "to revise"
+      },
+      "answer": "C",
+      "trap": "'revise' tanpa -s salah untuk subjek orang ketiga tunggal.",
+      "explanation": "Urutan present simple yang sejajar: analyzes, writes, revises. Subjek tunggal 'she' memakai -s."
+    },
+    {
+      "id": 16,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "The report includes charts, tables, and ___.",
+      "options": {
+        "A": "graph",
+        "B": "to graph",
+        "C": "graphed",
+        "D": "graphs"
+      },
+      "answer": "D",
+      "trap": "'to graph' adalah verb; daftar ini membutuhkan noun.",
+      "explanation": "Tiga kata benda jamak sejajar sebagai objek 'includes'."
+    },
+    {
+      "id": 17,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "hard",
+      "question": "Whether to stay or to ___, I need to decide before Friday.",
+      "options": {
+        "A": "go",
+        "B": "going",
+        "C": "goes",
+        "D": "went"
+      },
+      "answer": "A",
+      "trap": "'going' gerund merusak kesejajaran infinitive.",
+      "explanation": "Setelah 'whether to', pilihan kedua cukup memakai base verb: to stay or (to) go. Elipsis 'to' kedua lazim dan sejajar."
+    },
+    {
+      "id": 18,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "hard",
+      "question": "Not only ___ the password, but she also changed the username.",
+      "options": {
+        "A": "she forgot",
+        "B": "did she forget",
+        "C": "she did forgets",
+        "D": "does she forgets"
+      },
+      "answer": "B",
+      "trap": "'she forgot' tanpa inversi salah setelah not only di depan.",
+      "explanation": "Setelah 'not only' di awal kalimat, terjadi inversi: did + subjek + base verb (did she forget)."
+    },
+    {
+      "id": 19,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "medium",
+      "question": "Choose the parallel sentence.",
+      "options": {
+        "A": "She likes dancing, singing, and to paint.",
+        "B": "She likes to dance, singing, and painting.",
+        "C": "She likes dancing, singing, and painting.",
+        "D": "She likes dance, sing, and painting."
+      },
+      "answer": "C",
+      "trap": "Opsi A dan C mencampur gerund dengan infinitive.",
+      "explanation": "Semua item setelah 'likes' berbentuk gerund: dancing, singing, painting."
+    },
+    {
+      "id": 20,
+      "module": 8,
+      "topic": "Parallel Structure",
+      "difficulty": "easy",
+      "question": "The course covers grammar, vocabulary, and ___.",
+      "options": {
+        "A": "pronouncing",
+        "B": "pronounces",
+        "C": "pronounced",
+        "D": "pronunciation"
+      },
+      "answer": "D",
+      "trap": "'pronouncing' gerund sebagai topik mata pelajaran tidak sejajar dengan dua noun sebelumnya.",
+      "explanation": "Tiga kata benda topik sejajar sebagai objek 'covers'."
+    }
+  ]
+}

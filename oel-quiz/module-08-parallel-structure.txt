@@ -1,0 +1,226 @@
+STAGE 8: PARALLEL STRUCTURE
+Choose the best answer (A-D).
+
+1. [Parallel Structure | easy]
+She enjoys reading, swimming, and ___.
+   A. riding a bike
+   B. to ride a bike
+   C. rides a bike
+   D. rode a bike
+
+2. [Parallel Structure | easy]
+The hotel room was both clean and ___.
+   A. tidily
+   B. tidy
+   C. tidiness
+   D. to tidy
+
+3. [Parallel Structure | medium]
+Either Ana or her friends ___ coming to the party tonight.
+   A. is
+   B. was
+   C. are
+   D. has
+
+4. [Parallel Structure | easy]
+He is not only smart but also ___.
+   A. hardwork
+   B. he works hard
+   C. work hard
+   D. hardworking
+
+5. [Parallel Structure | medium]
+He wants to study, to practice, and ___ every day.
+   A. to improve
+   B. improving
+   C. improves
+   D. improved
+
+6. [Parallel Structure | medium]
+Neither the teacher nor the students ___ in the classroom.
+   A. was
+   B. were
+   C. is being
+   D. has
+
+7. [Parallel Structure | easy]
+She bought pens, notebooks, and ___.
+   A. ruler
+   B. to rule
+   C. rulers
+   D. ruled
+
+8. [Parallel Structure | medium]
+Reading, writing, and ___ are useful skills for students.
+   A. to listen
+   B. listens
+   C. listened
+   D. listening
+
+9. [Parallel Structure | medium]
+Choose the correctly balanced sentence.
+   A. The jacket is both warm and waterproof.
+   B. The jacket is both warm and it is waterproof.
+   C. The jacket is warm both and waterproof.
+   D. Both warm and waterproof is the jacket entirely.
+
+10. [Parallel Structure | easy]
+Yesterday, he cooked dinner, cleaned the kitchen, and ___ the floor.
+   A. mops
+   B. mopped
+   C. mopping
+   D. to mop
+
+11. [Parallel Structure | hard]
+She is taller than ___.
+   A. to her brother
+   B. than her brother is taller
+   C. her brother
+   D. as her brother
+
+12. [Parallel Structure | medium]
+You should rest, drink plenty of water, and ___ a break.
+   A. taking
+   B. to take
+   C. takes
+   D. take
+
+13. [Parallel Structure | easy]
+I am interested in reading, writing, and ___.
+   A. photography
+   B. photograph
+   C. to photograph
+   D. photographs
+
+14. [Parallel Structure | medium]
+The answer was not wrong but ___.
+   A. incompletely
+   B. incomplete
+   C. to complete
+   D. completeness
+
+15. [Parallel Structure | medium]
+First, she analyzes the data. Second, she writes a draft. Third, she ___ it carefully.
+   A. revising
+   B. revise
+   C. revises
+   D. to revise
+
+16. [Parallel Structure | easy]
+The report includes charts, tables, and ___.
+   A. graph
+   B. to graph
+   C. graphed
+   D. graphs
+
+17. [Parallel Structure | hard]
+Whether to stay or to ___, I need to decide before Friday.
+   A. go
+   B. going
+   C. goes
+   D. went
+
+18. [Parallel Structure | hard]
+Not only ___ the password, but she also changed the username.
+   A. she forgot
+   B. did she forget
+   C. she did forgets
+   D. does she forgets
+
+19. [Parallel Structure | medium]
+Choose the parallel sentence.
+   A. She likes dancing, singing, and to paint.
+   B. She likes to dance, singing, and painting.
+   C. She likes dancing, singing, and painting.
+   D. She likes dance, sing, and painting.
+
+20. [Parallel Structure | easy]
+The course covers grammar, vocabulary, and ___.
+   A. pronouncing
+   B. pronounces
+   C. pronounced
+   D. pronunciation
+
+==================================================
+ANSWER KEY (jangan dilihat sebelum menjawab)
+==================================================
+
+1. A
+   Why : Setelah 'enjoys', semua item harus gerund yang paralel: reading, swimming, riding.
+   Trap: 'to ride' adalah infinitive; bentuknya tidak sejajar dengan dua item sebelumnya.
+
+2. B
+   Why : Setelah 'both', kedua item sejajar: adjective + adjective (clean and tidy).
+   Trap: 'tidily' adalah adverb, tidak bisa menerangkan kata benda 'room' di pola ini.
+
+3. C
+   Why : Pada either/or, verb mengikuti subjek terdekat: 'friends' jamak, jadi 'are'.
+   Trap: 'is' mengikuti subjek pertama (Ana) yang jauh dari verb; itu jebakan klasik either/or.
+
+4. D
+   Why : 'not only ... but also' menuntut bentuk sejajar: adjective smart sejajar adjective hardworking.
+   Trap: 'he works hard' adalah clause penuh, bukan adjective.
+
+5. A
+   Why : Rangkaian infinitive harus sejajar: to study, to practice, to improve.
+   Trap: 'improving' adalah gerund; campur infinitive dan gerund dalam satu daftar merusak paralelisme.
+
+6. B
+   Why : Neither/nor: verb mengikuti subjek terdekat ('students' jamak) dan waktu lampau dari konteks implied 'were'.
+   Trap: 'was' mengikuti 'teacher' yang jauh; pola neither/nor selalu ke subjek kedua.
+
+7. C
+   Why : Tiga kata benda jamak sejajar: pens, notebooks, rulers.
+   Trap: 'ruler' tunggal merusak pola jamak daftar belanjaan.
+
+8. D
+   Why : Subjek majemuk gerund sejajar satu sama lain dan verb bantuannya jamak: are.
+   Trap: 'to listen' infinitive tidak sejajar dengan dua gerund sebelumnya.
+
+9. A
+   Why : Kedua adjective ('warm', 'waterproof') berada di posisi sejajar setelah 'both ... and'.
+   Trap: Opsi B menyisipkan clause penuh, sehingga keseimbangan 'both/and' rusak.
+
+10. B
+   Why : Rangkaian verb lampau sejajar: cooked, cleaned, mopped.
+   Trap: 'mops' present tense tiba-tiba muncul di tengah rangkaian lampau.
+
+11. C
+   Why : Setelah than, frasa benda sejajar dengan 'she': taller than her brother (bandingkan orang ke orang).
+   Trap: 'than her brother is taller' berlebihan dan mengulang comparative.
+
+12. D
+   Why : Setelah modal 'should', semua verb dalam daftar memakai base form: rest, drink, take.
+   Trap: 'taking' gerund tidak bisa langsung mengikuti modal 'should' dalam daftar ini.
+
+13. A
+   Why : Setelah 'in', ketiga item adalah hobi berbentuk noun/gerund: reading, writing, photography.
+   Trap: 'to photograph' infinitive tidak sejajar setelah preposisi 'in'.
+
+14. B
+   Why : 'not wrong but ___' menuntut adjective sejajar: wrong dan incomplete.
+   Trap: 'incompletely' adverb tidak bisa menjadi komplemen subjek 'answer'.
+
+15. C
+   Why : Urutan present simple yang sejajar: analyzes, writes, revises. Subjek tunggal 'she' memakai -s.
+   Trap: 'revise' tanpa -s salah untuk subjek orang ketiga tunggal.
+
+16. D
+   Why : Tiga kata benda jamak sejajar sebagai objek 'includes'.
+   Trap: 'to graph' adalah verb; daftar ini membutuhkan noun.
+
+17. A
+   Why : Setelah 'whether to', pilihan kedua cukup memakai base verb: to stay or (to) go. Elipsis 'to' kedua lazim dan sejajar.
+   Trap: 'going' gerund merusak kesejajaran infinitive.
+
+18. B
+   Why : Setelah 'not only' di awal kalimat, terjadi inversi: did + subjek + base verb (did she forget).
+   Trap: 'she forgot' tanpa inversi salah setelah not only di depan.
+
+19. C
+   Why : Semua item setelah 'likes' berbentuk gerund: dancing, singing, painting.
+   Trap: Opsi A dan C mencampur gerund dengan infinitive.
+
+20. D
+   Why : Tiga kata benda topik sejajar sebagai objek 'covers'.
+   Trap: 'pronouncing' gerund sebagai topik mata pelajaran tidak sejajar dengan dua noun sebelumnya.

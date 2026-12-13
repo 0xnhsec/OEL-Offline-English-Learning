@@ -1,0 +1,327 @@
+{
+  "title": "Stage 9: Mixed Written Expression & Error Correction",
+  "language": "en",
+  "total": 20,
+  "questions": [
+    {
+      "id": 1,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Which part of the following sentence contains an error? \"The number of students ___ increasing every year.\"",
+      "options": {
+        "A": "are increasing (replacing the blank)",
+        "B": "The number of students",
+        "C": "every year",
+        "D": "No error"
+      },
+      "answer": "A",
+      "trap": "Ear trap: kata terdekat sebelum verb memang 'students', tetapi head subjeknya 'number'.",
+      "explanation": "Head subjeknya 'number' (tunggal), jadi verb-nya 'is', bukan 'are'. 'Students' yang jamak adalah jebakan karena posisinya dekat verb."
+    },
+    {
+      "id": 2,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "She is a honest teacher.",
+        "B": "She is an honest teacher.",
+        "C": "She is honest teacher.",
+        "D": "She is the honest teacher by profession."
+      },
+      "answer": "B",
+      "trap": "'a honest' mengikuti huruf, bukan bunyi. Article dipilih berdasarkan bunyi pertama.",
+      "explanation": "'honest' diawali bunyi vokal karena huruf h tidak diucapkan, jadi article-nya 'an'."
+    },
+    {
+      "id": 3,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which part contains an error? \"Yesterday, he goes to the market and buys some rice.\"",
+      "options": {
+        "A": "Yesterday",
+        "B": "to the market",
+        "C": "he goes",
+        "D": "and buys some rice"
+      },
+      "answer": "C",
+      "trap": "Sering hanya verb kedua yang diperbaiki; di sini keduanya harus lampau.",
+      "explanation": "Marker 'yesterday' menuntut past tense: 'went' dan 'bought'. Dua verb sekaligus salah waktu."
+    },
+    {
+      "id": 4,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Which sentence is a complete sentence (bukan fragment)?",
+      "options": {
+        "A": "Because the rain was heavy.",
+        "B": "Running very fast toward the bus.",
+        "C": "After the rain stopped yesterday.",
+        "D": "The rain was heavy, so we stayed home."
+      },
+      "answer": "D",
+      "trap": "Tiga lainnya fragment: diawali because/after tanpa clause utama, atau hanya frasa.",
+      "explanation": "Hanya satu-satunya yang punya subjek + verb lengkap dan bisa berdiri sendiri."
+    },
+    {
+      "id": 5,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which sentence is a run-on sentence?",
+      "options": {
+        "A": "She studied hard she passed the exam.",
+        "B": "She studied hard, and she passed the exam.",
+        "C": "She studied hard; she passed the exam.",
+        "D": "Because she studied hard, she passed the exam."
+      },
+      "answer": "A",
+      "trap": "Opsi A memakai 'and', opsi C titik koma, opsi D dependent clause yang benar.",
+      "explanation": "Dua clause lengkap digabung tanpa conjunction atau tanda titik/koma yang benar."
+    },
+    {
+      "id": 6,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which part contains an error? \"The report has written by Budi yesterday.\"",
+      "options": {
+        "A": "The report",
+        "B": "has written",
+        "C": "by Budi",
+        "D": "yesterday"
+      },
+      "answer": "B",
+      "trap": "Head subjek 'report' tidak bisa menulis; bentuk pasifnya butuh 'been'.",
+      "explanation": "Passive present perfect membutuhkan 'has been written'. 'has written' adalah active perfect."
+    },
+    {
+      "id": 7,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which part contains an error? \"He likes swimming, running, and to cycle.\"",
+      "options": {
+        "A": "He likes",
+        "B": "swimming",
+        "C": "to cycle",
+        "D": "running, and"
+      },
+      "answer": "C",
+      "trap": "'to cycle' infinitive menyusup di tengah daftar gerund.",
+      "explanation": "Daftar setelah 'likes' harus sejajar gerund semua: swimming, running, and cycling."
+    },
+    {
+      "id": 8,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "I am interested for mathematics.",
+        "B": "I am interested on mathematics.",
+        "C": "I am interested at mathematics.",
+        "D": "I am interested in mathematics."
+      },
+      "answer": "D",
+      "trap": "'for/on/at' adalah preposisi yang sering tertukar karena terjemahan Indonesia sama-sama 'pada/untuk'.",
+      "explanation": "Kata sifat 'interested' selalu diikuti preposisi 'in'."
+    },
+    {
+      "id": 9,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which part contains an error? \"Each of the students have a locker in this school.\"",
+      "options": {
+        "A": "have",
+        "B": "Each of the students",
+        "C": "a locker",
+        "D": "in this school"
+      },
+      "answer": "A",
+      "trap": "'students' jamak yang dekat verb adalah jebakan agreement.",
+      "explanation": "Head subjeknya 'each' (tunggal), jadi verb-nya 'has'."
+    },
+    {
+      "id": 10,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "Please drive careful on this narrow road.",
+        "B": "Please drive carefully on this narrow road.",
+        "C": "Please drive care on this narrow road.",
+        "D": "Please careful drive on this narrow road."
+      },
+      "answer": "B",
+      "trap": "'careful' menerangkan noun, sedangkan yang diterangkan di sini adalah action.",
+      "explanation": "Verb 'drive' diterangkan adverb 'carefully', bukan adjective 'careful'."
+    },
+    {
+      "id": 11,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "hard",
+      "question": "Which part contains an error? \"I didn't saw anything in the dark room.\"",
+      "options": {
+        "A": "I didn't",
+        "B": "anything",
+        "C": "saw",
+        "D": "in the dark room"
+      },
+      "answer": "C",
+      "trap": "'saw' terasa benar karena memang lampau, tetapi 'did' sudah menanggung waktu lampau.",
+      "explanation": "Setelah 'didn't', verb memakai bentuk dasar: 'see'. 'didn't saw' memakai dua penanda lampau sekaligus."
+    },
+    {
+      "id": 12,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "The students finished their homework by theirselves.",
+        "B": "The students theirselves finished their homework.",
+        "C": "The students finished their homework theirselves.",
+        "D": "The students finished their homework themselves."
+      },
+      "answer": "D",
+      "trap": "'theirselves' adalah bentuk yang secara analogi terlihat masuk akal tetapi tidak ada dalam bahasa Inggris baku.",
+      "explanation": "Reflexive untuk subjek jamak orang ketiga adalah 'themselves', dan di kalimat aktif biasa tidak selalu diperlukan; bentuk 'theirselves' tidak pernah benar."
+    },
+    {
+      "id": 13,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Look at those black clouds! It ___ rain soon.",
+      "options": {
+        "A": "is going to",
+        "B": "will to",
+        "C": "going to",
+        "D": "is go to"
+      },
+      "answer": "A",
+      "trap": "'will to' mencampur will dengan infinitive marker.",
+      "explanation": "Prediksi dari bukti yang terlihat sekarang memakai 'be going to': 'It is going to rain'."
+    },
+    {
+      "id": 14,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "hard",
+      "question": "Choose the sentence with the correct modifier placement.",
+      "options": {
+        "A": "Walking home, the rain soaked Budi.",
+        "B": "Budi, walking home, was soaked by the rain.",
+        "C": "The rain walked home and soaked Budi.",
+        "D": "Walking home soaked Budi in the rain."
+      },
+      "answer": "B",
+      "trap": "Opsi A membuat 'the rain' seolah-olah yang berjalan pulang.",
+      "explanation": "Modifier 'walking home' harus menempel pada subjek yang benar-benar berjalan, yaitu Budi."
+    },
+    {
+      "id": 15,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "Sun rises in the east every morning.",
+        "B": "A sun rises in east every morning.",
+        "C": "The sun rises in the east every morning.",
+        "D": "Sun is rises in the east."
+      },
+      "answer": "C",
+      "trap": "Nol article untuk benda unik adalah pola yang hanya berlaku untuk hal umum/abstrak.",
+      "explanation": "Benda unik 'sun' memakai 'the', dan arah 'east' sebagai titik tetap juga memakai 'the'."
+    },
+    {
+      "id": 16,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Which part contains an error? \"She is more smarter than her sister.\"",
+      "options": {
+        "A": "She is",
+        "B": "than her sister",
+        "C": "(no error)",
+        "D": "more smarter"
+      },
+      "answer": "D",
+      "trap": "'more smarter' terdengar menekankan, tetapi dalam grammar baku itu berlebihan.",
+      "explanation": "Comparative untuk 'smart' cukup 'smarter' atau 'more intelligent'; menggabungkan more + -er adalah dobel."
+    },
+    {
+      "id": 17,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Choose the correct sentence.",
+      "options": {
+        "A": "If it rains tomorrow, we will stay at home.",
+        "B": "If it rains tomorrow, we stays at home.",
+        "C": "If it will rain tomorrow, we will stay at home.",
+        "D": "If it rains tomorrow, we would stayed at home."
+      },
+      "answer": "A",
+      "trap": "'would stayed' mencampur conditional type 2/3 ke situasi future yang nyata.",
+      "explanation": "Conditional type 1: if + present simple, hasil future dengan will + base verb."
+    },
+    {
+      "id": 18,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "hard",
+      "question": "Which part contains an error? \"The letter was written by he yesterday.\"",
+      "options": {
+        "A": "The letter",
+        "B": "by he",
+        "C": "was written",
+        "D": "yesterday"
+      },
+      "answer": "B",
+      "trap": "'he' benar sebagai subjek, tetapi posisinya di sini adalah objek preposisi.",
+      "explanation": "Setelah preposisi 'by' selalu object pronoun: 'by him', bukan subjek 'he'."
+    },
+    {
+      "id": 19,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "easy",
+      "question": "Choose the best correction for this run-on: \"The library closes at nine it opens at eight in the morning.\"",
+      "options": {
+        "A": "The library closes at nine it opens at eight in the morning.",
+        "B": "The library closes at nine, it opens at eight in the morning.",
+        "C": "The library closes at nine; it opens at eight in the morning.",
+        "D": "Because the library closes at nine it opens at eight."
+      },
+      "answer": "C",
+      "trap": "Opsi C comma splice; opsi D mengubah makna jadi sebab-akibat yang salah.",
+      "explanation": "Dua clause lengkap dapat digabung sah dengan titik koma (atau and). Koma saja tetap run-on (comma splice)."
+    },
+    {
+      "id": 20,
+      "module": 9,
+      "topic": "Mixed Written Expression & Error Correction",
+      "difficulty": "medium",
+      "question": "Which part contains an error? \"Neither the manager nor the assistants was present at the meeting.\"",
+      "options": {
+        "A": "Neither the manager",
+        "B": "nor the assistants",
+        "C": "at the meeting",
+        "D": "was present"
+      },
+      "answer": "D",
+      "trap": "'manager' yang jauh dari verb adalah jebakan agreement.",
+      "explanation": "Pada neither/nor verb mengikuti subjek terdekat: 'assistants' jamak, jadi 'were'."
+    }
+  ]
+}

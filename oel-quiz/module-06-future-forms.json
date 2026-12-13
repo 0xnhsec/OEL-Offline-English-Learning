@@ -1,5 +1,5 @@
 {
-  "title": "Module 9: Future Tense (will, be going to)",
+  "title": "Stage 6: Future Forms (will, be going to)",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "B",
       "trap": "Semua opsi adalah prediksi, tapi dasarnya berbeda.",
-      "explanation": "Ada bukti terlihat sekarang (awan gelap) = be going to. 'I think...' = opini = will."
+      "explanation": "Ada bukti terlihat sekarang (awan gelap) = be going to. 'I think...' = opini = will.",
+      "module": 6
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "B",
       "trap": "'going to' juga prediksi, tapi berdasarkan bukti.",
-      "explanation": "Opini/perkiraan pribadi = will."
+      "explanation": "Opini/perkiraan pribadi = will.",
+      "module": 6
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "C",
       "trap": "Semua opsi menyangkut handphone.",
-      "explanation": "Keputusan saat berbicara = will. Keputusan sebelumnya = be going to."
+      "explanation": "Keputusan saat berbicara = will. Keputusan sebelumnya = be going to.",
+      "module": 6
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "A",
       "trap": "'will' sering dipakai untuk semua rencana.",
-      "explanation": "Niat yang sudah diputuskan sebelum berbicara = be going to."
+      "explanation": "Niat yang sudah diputuskan sebelum berbicara = be going to.",
+      "module": 6
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "B",
       "trap": "'going to' terdengar seperti niat kuat.",
-      "explanation": "Janji = will / won't."
+      "explanation": "Janji = will / won't.",
+      "module": 6
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "A",
       "trap": "Pelaku tunggal membuat -s menggoda.",
-      "explanation": "will selalu diikuti base form tanpa -s."
+      "explanation": "will selalu diikuti base form tanpa -s.",
+      "module": 6
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "'to' membuat orang mengira verb berikutnya bentuk to-infinitive.",
-      "explanation": "be going to + base form (study)."
+      "explanation": "be going to + base form (study).",
+      "module": 6
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "B",
       "trap": "Bentuk be hilang atau tidak cocok dengan subjek.",
-      "explanation": "Struktur lengkap: subjek + be (am/is/are) + going to + base form."
+      "explanation": "Struktur lengkap: subjek + be (am/is/are) + going to + base form.",
+      "module": 6
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "C",
       "trap": "'Will' dikira satu-satunya pembentuk pertanyaan masa depan.",
-      "explanation": "be going to: kata kerja be dipindah ke depan (Are you going to...)."
+      "explanation": "be going to: kata kerja be dipindah ke depan (Are you going to...).",
+      "module": 6
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "A",
       "trap": "Jawaban 'I do' mengikuti pola present simple.",
-      "explanation": "Jawaban singkat mengulang auxiliary: Yes, I will."
+      "explanation": "Jawaban singkat mengulang auxiliary: Yes, I will.",
+      "module": 6
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "D",
       "trap": "'to' sering muncul setelah modal di bahasa Indonesia ('akan untuk').",
-      "explanation": "Modal will + base form tanpa 'to'."
+      "explanation": "Modal will + base form tanpa 'to'.",
+      "module": 6
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "A",
       "trap": "'will get' terdengar logis karena masa depan.",
-      "explanation": "Setelah when/after/as soon as/before, masa depan dinyatakan dengan present simple."
+      "explanation": "Setelah when/after/as soon as/before, masa depan dinyatakan dengan present simple.",
+      "module": 6
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "A",
       "trap": "'help' saja tampak cukup.",
-      "explanation": "Klausa utama dalam first conditional memakai will + base form."
+      "explanation": "Klausa utama dalam first conditional memakai will + base form.",
+      "module": 6
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "C",
       "trap": "'met' tampak seperti rencana yang pasti.",
-      "explanation": "Present continuous + waktu mendatang menandai janji/atur jadwal yang sudah pasti."
+      "explanation": "Present continuous + waktu mendatang menandai janji/atur jadwal yang sudah pasti.",
+      "module": 6
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "D",
       "trap": "'will starts' menggabungkan will dan -s.",
-      "explanation": "Jadwal/timetable tetap memakai present simple walau di masa depan."
+      "explanation": "Jadwal/timetable tetap memakai present simple walau di masa depan.",
+      "module": 6
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "D",
       "trap": "Kesalahan kecil (-es) mudah terlewat.",
-      "explanation": "will tidak pernah diikuti verb ber-s: will goes salah."
+      "explanation": "will tidak pernah diikuti verb ber-s: will goes salah.",
+      "module": 6
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "B",
       "trap": "'going to' terdengar seperti tawaran sopan.",
-      "explanation": "Tawaran spontan = will (I'll)."
+      "explanation": "Tawaran spontan = will (I'll).",
+      "module": 6
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "C",
       "trap": "'Perhaps', 'might', 'may' semuanya terdengar yakin.",
-      "explanation": "'I'm sure' menyatakan keyakinan tinggi. Perhaps/might/may menyatakan kemungkinan."
+      "explanation": "'I'm sure' menyatakan keyakinan tinggi. Perhaps/might/may menyatakan kemungkinan.",
+      "module": 6
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "C",
       "trap": "'you finish' tampak seperti klausa lengkap.",
-      "explanation": "'If' menjadikan 'If you finish early' dependent. 'we will leave' = independent."
+      "explanation": "'If' menjadikan 'If you finish early' dependent. 'we will leave' = independent.",
+      "module": 6
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "D",
       "trap": "Kata 'will' juga bisa noun (a will).",
-      "explanation": "Di sini 'will' mendahului verb dan menandai masa depan = modal (auxiliary) verb."
+      "explanation": "Di sini 'will' mendahului verb dan menandai masa depan = modal (auxiliary) verb.",
+      "module": 6
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "A",
       "trap": "Present tense mengabaikan 'rained' (lampau).",
-      "explanation": "Rencana masa lalu yang tidak terlaksana = was/were going to."
+      "explanation": "Rencana masa lalu yang tidak terlaksana = was/were going to.",
+      "module": 6
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "D",
       "trap": "'will arrive' tampak benar karena masa depan.",
-      "explanation": "Time clause memakai present simple: 'when I arrive'."
+      "explanation": "Time clause memakai present simple: 'when I arrive'.",
+      "module": 6
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "A",
       "trap": "'going' pada 'going to the library' juga terdengar masa depan.",
-      "explanation": "'going to study' = rencana (future). 'going to the library' = bergerak ke tempat."
+      "explanation": "'going to study' = rencana (future). 'going to the library' = bergerak ke tempat.",
+      "module": 6
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "A",
       "trap": "'When I finish' tampak seperti satu pola yang sama.",
-      "explanation": "Compound = dua independent clause dengan 'and'."
+      "explanation": "Compound = dua independent clause dengan 'and'.",
+      "module": 6
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "C",
       "trap": "Auxiliary 'will' berada di depan.",
-      "explanation": "VP = will fix the bug; HEAD = main verb 'fix'."
+      "explanation": "VP = will fix the bug; HEAD = main verb 'fix'.",
+      "module": 6
     }
   ]
 }

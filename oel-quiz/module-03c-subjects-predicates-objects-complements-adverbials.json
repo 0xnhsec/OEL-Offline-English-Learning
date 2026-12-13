@@ -1,5 +1,5 @@
 {
-  "title": "Module 4: Subjects, Predicates, Objects, Complements, Adverbials",
+  "title": "Stage 3 (lanjutan): Subjects, Predicates, Objects, Complements, Adverbials",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "A",
       "trap": "Noun phrase kedua juga NP.",
-      "explanation": "Subjek = pelaku/NP sebelum predikat."
+      "explanation": "Subjek = pelaku/NP sebelum predikat.",
+      "module": 3
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "C",
       "trap": "Predikat dikira hanya verb.",
-      "explanation": "Predikat = verb + semua yang mengikuti, kecuali subjek."
+      "explanation": "Predikat = verb + semua yang mengikuti, kecuali subjek.",
+      "module": 3
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "B",
       "trap": "Dikira tidak ada objek.",
-      "explanation": "Objek langsung menerima aksi verb transitif."
+      "explanation": "Objek langsung menerima aksi verb transitif.",
+      "module": 3
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "A",
       "trap": "'the library' adalah NP, dikira objek.",
-      "explanation": "Adverbial menjelaskan tempat/waktu/cara/alasan; di sini PP tempat."
+      "explanation": "Adverbial menjelaskan tempat/waktu/cara/alasan; di sini PP tempat.",
+      "module": 3
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "C",
       "trap": "Posisinya setelah verb, seperti objek.",
-      "explanation": "Setelah linking verb 'is', ia mendeskripsikan subjek."
+      "explanation": "Setelah linking verb 'is', ia mendeskripsikan subjek.",
+      "module": 3
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "A",
       "trap": "PP muncul setelah verb juga.",
-      "explanation": "Objek adalah NP, berinti noun/pronoun."
+      "explanation": "Objek adalah NP, berinti noun/pronoun.",
+      "module": 3
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "D",
       "trap": "Dikira butuh objek.",
-      "explanation": "Subjek + predikat sudah kalimat ('Birds fly.')."
+      "explanation": "Subjek + predikat sudah kalimat ('Birds fly.').",
+      "module": 3
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "B",
       "trap": "'seems' terlihat seperti aksi.",
-      "explanation": "Menghubungkan subjek dengan complement."
+      "explanation": "Menghubungkan subjek dengan complement.",
+      "module": 3
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "A",
       "trap": "Adjective setelah verb dikira adverbial.",
-      "explanation": "Setelah linking verb 'became', complement mendeskripsikan subjek."
+      "explanation": "Setelah linking verb 'became', complement mendeskripsikan subjek.",
+      "module": 3
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "B",
       "trap": "'evening' dikira tempat.",
-      "explanation": "Adverbial waktu menjawab 'kapan?'."
+      "explanation": "Adverbial waktu menjawab 'kapan?'.",
+      "module": 3
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "A",
       "trap": "Posisinya di akhir.",
-      "explanation": "Adverbial cara menjawab 'bagaimana?'."
+      "explanation": "Adverbial cara menjawab 'bagaimana?'.",
+      "module": 3
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "C",
       "trap": "'storm' dikira sebab fisik.",
-      "explanation": "'because of' menjawab 'kenapa?'."
+      "explanation": "'because of' menjawab 'kenapa?'.",
+      "module": 3
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "C",
       "trap": "Verb dikira inti kalimat.",
-      "explanation": "Subjek biasanya NP."
+      "explanation": "Subjek biasanya NP.",
+      "module": 3
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "A",
       "trap": "'the lab' tepat sebelum verb.",
-      "explanation": "Subjek = HEAD 'report' beserta modifier-nya."
+      "explanation": "Subjek = HEAD 'report' beserta modifier-nya.",
+      "module": 3
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "D",
       "trap": "'the morning' muncul pertama.",
-      "explanation": "'In the morning' adalah adverbial (PP)."
+      "explanation": "'In the morning' adalah adverbial (PP).",
+      "module": 3
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "C",
       "trap": "'her' juga berposisi objek.",
-      "explanation": "'her' = penerima (IO), 'a prize' = yang diberikan."
+      "explanation": "'her' = penerima (IO), 'a prize' = yang diberikan.",
+      "module": 3
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "C",
       "trap": "'cold' bisa dikira adverb.",
-      "explanation": "'felt' = linking verb; 'cold' mendeskripsikan 'room'."
+      "explanation": "'felt' = linking verb; 'cold' mendeskripsikan 'room'.",
+      "module": 3
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "D",
       "trap": "Semua terlihat penting.",
-      "explanation": "Adverbial umumnya opsional."
+      "explanation": "Adverbial umumnya opsional.",
+      "module": 3
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "B",
       "trap": "Semua punya NP/pronoun.",
-      "explanation": "'crashed' intransitive."
+      "explanation": "'crashed' intransitive.",
+      "module": 3
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "D",
       "trap": "NP setelah verb dikira objek.",
-      "explanation": "Setelah linking verb 'is', NP mendeskripsikan/merename subjek."
+      "explanation": "Setelah linking verb 'is', NP mendeskripsikan/merename subjek.",
+      "module": 3
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "A",
       "trap": "Keduanya NP setelah verb.",
-      "explanation": "Linking verb = tanda subject complement."
+      "explanation": "Linking verb = tanda subject complement.",
+      "module": 3
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "B",
       "trap": "NP setelah 'him' dikira objek lagi.",
-      "explanation": "'him' = objek; 'a reliable partner' mendeskripsikan 'him'."
+      "explanation": "'him' = objek; 'a reliable partner' mendeskripsikan 'him'.",
+      "module": 3
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "C",
       "trap": "'yesterday' dikira objek.",
-      "explanation": "'the bug' = DO; 'yesterday' = adverbial waktu."
+      "explanation": "'the bug' = DO; 'yesterday' = adverbial waktu.",
+      "module": 3
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "B",
       "trap": "Klausa tidak terlihat seperti adverbial.",
-      "explanation": "Adverbial bisa berupa klausa (alasan)."
+      "explanation": "Adverbial bisa berupa klausa (alasan).",
+      "module": 3
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "B",
       "trap": "'weak password' terlihat mirip.",
-      "explanation": "'seems' linking verb + 'weak' mendeskripsikan subjek."
+      "explanation": "'seems' linking verb + 'weak' mendeskripsikan subjek.",
+      "module": 3
     }
   ]
 }

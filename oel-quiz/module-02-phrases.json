@@ -1,5 +1,5 @@
 {
-  "title": "Module 2: Phrases",
+  "title": "Stage 2: Phrases",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "D",
       "trap": "'security' juga noun.",
-      "explanation": "HEAD = inti frasa. 'security' dan 'new' hanya modifier dari 'policy'."
+      "explanation": "HEAD = inti frasa. 'security' dan 'new' hanya modifier dari 'policy'.",
+      "module": 2
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "C",
       "trap": "Ada NP 'the folder' di dalamnya.",
-      "explanation": "Diawali preposition 'in' = PP. NP hanya bagian di dalamnya."
+      "explanation": "Diawali preposition 'in' = PP. NP hanya bagian di dalamnya.",
+      "module": 2
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "C",
       "trap": "'very' adverb, jadi dikira AdvP.",
-      "explanation": "HEAD = 'secure' (adjective), jadi AdjP. 'very' modifier."
+      "explanation": "HEAD = 'secure' (adjective), jadi AdjP. 'very' modifier.",
+      "module": 2
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "C",
       "trap": "Kata pertama sering dianggap inti.",
-      "explanation": "Pada VP, HEAD = main verb. 'has' dan 'been' auxiliary."
+      "explanation": "Pada VP, HEAD = main verb. 'has' dan 'been' auxiliary.",
+      "module": 2
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "C",
       "trap": "NP di dalamnya sering menarik perhatian.",
-      "explanation": "PP = preposition + NP. HEAD-nya preposition."
+      "explanation": "PP = preposition + NP. HEAD-nya preposition.",
+      "module": 2
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "B",
       "trap": "Modifier 'very' sering dilihat dulu.",
-      "explanation": "Nama frasa mengikuti HEAD-nya."
+      "explanation": "Nama frasa mengikuti HEAD-nya.",
+      "module": 2
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "Hanya satu kata, jadi dikira bukan frasa.",
-      "explanation": "Satu pronoun bisa menjadi HEAD sekaligus seluruh NP."
+      "explanation": "Satu pronoun bisa menjadi HEAD sekaligus seluruh NP.",
+      "module": 2
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "C",
       "trap": "Modifier sering lebih banyak.",
-      "explanation": "NP berinti noun (atau pronoun)."
+      "explanation": "NP berinti noun (atau pronoun).",
+      "module": 2
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "A",
       "trap": "Semua memuat kata 'server' dan 'crashed'.",
-      "explanation": "Frasa tidak punya subject + finite verb. 'crashed' di sini modifier (adjective)."
+      "explanation": "Frasa tidak punya subject + finite verb. 'crashed' di sini modifier (adjective).",
+      "module": 2
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "A",
       "trap": "Hanya menghitung NP terluar.",
-      "explanation": "NP besar 'the book on the table' dan NP bersarang 'the table'."
+      "explanation": "NP besar 'the book on the table' dan NP bersarang 'the table'.",
+      "module": 2
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "C",
       "trap": "'there' pro-form untuk tempat.",
-      "explanation": "Tes substitution: NP orang diganti pronoun 'she'."
+      "explanation": "Tes substitution: NP orang diganti pronoun 'she'.",
+      "module": 2
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "D",
       "trap": "Semua opsi memakai kata yang sama.",
-      "explanation": "Hanya kelompok yang utuh bisa dipindah ke depan."
+      "explanation": "Hanya kelompok yang utuh bisa dipindah ke depan.",
+      "module": 2
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "B",
       "trap": "'the park' (NP) ada di dalamnya.",
-      "explanation": "Tes question: jawaban wh-question = satu konstituen; HEAD 'in' = PP."
+      "explanation": "Tes question: jawaban wh-question = satu konstituen; HEAD 'in' = PP.",
+      "module": 2
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "B",
       "trap": "'dark' berada di akhir.",
-      "explanation": "HEAD AdjP = adjective 'afraid'. 'of the dark' pelengkap."
+      "explanation": "HEAD AdjP = adjective 'afraid'. 'of the dark' pelengkap.",
+      "module": 2
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "C",
       "trap": "'reasons' noun terakhir.",
-      "explanation": "HEAD PP selalu preposition."
+      "explanation": "HEAD PP selalu preposition.",
+      "module": 2
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "A",
       "trap": "'will' paling depan.",
-      "explanation": "HEAD VP = main verb."
+      "explanation": "HEAD VP = main verb.",
+      "module": 2
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "D",
       "trap": "'very polite' mirip.",
-      "explanation": "'quite quickly' = AdvP. 'very polite' = AdjP; 'to the email' = PP."
+      "explanation": "'quite quickly' = AdvP. 'very polite' = AdjP; 'to the email' = PP.",
+      "module": 2
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "B",
       "trap": "Semua tampak pendek.",
-      "explanation": "'she runs' punya subject + finite verb = klausa."
+      "explanation": "'she runs' punya subject + finite verb = klausa.",
+      "module": 2
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "B",
       "trap": "'coffee' adalah isi.",
-      "explanation": "HEAD = 'cup'; 'of coffee' = PP pelengkap."
+      "explanation": "HEAD = 'cup'; 'of coffee' = PP pelengkap.",
+      "module": 2
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "A",
       "trap": "'students' plural.",
-      "explanation": "HEAD = 'number'; dan inilah sebab verb-nya singular."
+      "explanation": "HEAD = 'number'; dan inilah sebab verb-nya singular.",
+      "module": 2
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "B",
       "trap": "Sulit menghitung dengan cepat.",
-      "explanation": "Opsi benar hanya 'on Friday'. Opsi lain 0, 2, atau 3."
+      "explanation": "Opsi benar hanya 'on Friday'. Opsi lain 0, 2, atau 3.",
+      "module": 2
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "D",
       "trap": "Seluruh frasa terlihat 'berhubungan'.",
-      "explanation": "'to the problem' = PP di dalam NP 'the key to the problem'."
+      "explanation": "'to the problem' = PP di dalam NP 'the key to the problem'.",
+      "module": 2
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "A",
       "trap": "Panjang dikira pembeda.",
-      "explanation": "Klausa = subject + finite verb; frasa tidak."
+      "explanation": "Klausa = subject + finite verb; frasa tidak.",
+      "module": 2
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "D",
       "trap": "'team' noun terakhir.",
-      "explanation": "HEAD AdjP = adjective 'proud'; 'of her team' = pelengkap."
+      "explanation": "HEAD AdjP = adjective 'proud'; 'of her team' = pelengkap.",
+      "module": 2
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "D",
       "trap": "'the park' dan 'the beach' adalah NP.",
-      "explanation": "'and' menghubungkan dua PP lengkap; tes coordination membuktikan keduanya konstituen."
+      "explanation": "'and' menghubungkan dua PP lengkap; tes coordination membuktikan keduanya konstituen.",
+      "module": 2
     }
   ]
 }

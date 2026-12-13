@@ -1,378 +1,378 @@
-EXAM: MIXED (MODULES 1-9)
+FINAL EXAM: MIXED (STAGES 1-10)
 Choose the best answer (A-D).
 
-1. [M4 Subjects, Predicates, Objects, Complements, Adverbials | medium]
+1. [Subjects, Predicates, Objects, Complements, Adverbials | medium]
 Which sentence contains an adverbial of place?
    A. The files were deleted yesterday.
    B. The files are very old.
    C. The files are important.
    D. The files are stored on the server.
 
-2. [M7 Types of Sentences | easy]
+2. [Types of Sentences | easy]
 'Ali and Budi fixed the bug.' is a ___ sentence.
    A. simple
    B. complex
    C. compound-complex
    D. compound
 
-3. [M6 Subject-Verb Agreement | easy]
+3. [Subject-Verb Agreement | easy]
 The scissors ___ on the desk.
    A. are
    B. has been
    C. is
    D. was
 
-4. [M9 Future Tense (will, be going to) | easy]
+4. [Future Tense (will, be going to) | easy]
 ___ the update fix the bug?
    A. Are
    B. Will
    C. Does
    D. Is going
 
-5. [M3 Clauses | hard]
+5. [Clauses | hard]
 Which dependent clause fixes the fragment? 'Although the patch was available.'
    A. Although the patch.
    B. Although the patch was available, we delayed the update.
    C. Although the patch was available we.
    D. Although the patch was available, and.
 
-6. [M9 Future Tense (will, be going to) | medium]
+6. [Future Tense (will, be going to) | medium]
 After the scan ___, we will review the results.
    A. is finishing
    B. finished
    C. will finish
    D. finishes
 
-7. [M1 Parts of Speech | medium]
+7. [Parts of Speech | medium]
 The word 'run' in 'We had a long run this morning.' is a ___.
    A. noun
    B. adjective
    C. adverb
    D. verb
 
-8. [M2 Phrases | medium]
+8. [Phrases | medium]
 In 'the very old server', 'very old' is a(n) ___.
    A. adverb phrase (AdvP)
    B. adjective phrase (AdjP)
    C. prepositional phrase (PP)
    D. noun phrase (NP)
 
-9. [M7 Types of Sentences | hard]
+9. [Types of Sentences | hard]
 Which is compound-complex?
    A. When the alarm rang, we left, and the guards locked the gate.
    B. We left, and the guards locked the gate.
    C. We left when the alarm rang.
    D. When the alarm rang, we left.
 
-10. [M6 Subject-Verb Agreement | easy]
+10. [Subject-Verb Agreement | easy]
 A number of students ___ absent today.
    A. is
    B. has been
    C. was
    D. are
 
-11. [M5 Articles, Demonstratives, Possessives, Quantifiers | medium]
+11. [Articles, Demonstratives, Possessives, Quantifiers | medium]
 I don't like this color. Show me ___ one.
    A. the another
    B. others
    C. another
    D. other
 
-12. [M1 Parts of Speech | easy]
+12. [Parts of Speech | easy]
 Which sentence contains an interjection?
    A. Who is waiting for me?
    B. They waited for me.
    C. Hey, wait for me.
    D. We wait for them.
 
-13. [M2 Phrases | easy]
+13. [Phrases | easy]
 'extremely quickly' is a(n) ___.
    A. adjective phrase (AdjP)
    B. noun phrase (NP)
    C. adverb phrase (AdvP)
    D. prepositional phrase (PP)
 
-14. [M1 Parts of Speech | easy]
+14. [Parts of Speech | easy]
 Which word is an adverb in: 'She spoke clearly during the presentation.'?
    A. presentation
    B. during
    C. spoke
    D. clearly
 
-15. [M4 Subjects, Predicates, Objects, Complements, Adverbials | easy]
+15. [Subjects, Predicates, Objects, Complements, Adverbials | easy]
 What is the indirect object in 'She gave the client a report.'?
    A. gave
    B. the client
    C. She
    D. a report
 
-16. [M8 Present Tense and Past Tense | hard]
+16. [Present Tense and Past Tense | hard]
 Which sentence uses past perfect correctly?
    A. By the time we arrived, the session has started.
    B. By the time we arrived, the session have started.
    C. By the time we arrived, the session had start.
    D. By the time we arrived, the session had started.
 
-17. [M1 Parts of Speech | easy]
+17. [Parts of Speech | easy]
 In 'They finished the scan', the word 'They' is a ___.
    A. adjective
    B. verb
    C. noun
    D. pronoun
 
-18. [M7 Types of Sentences | easy]
+18. [Types of Sentences | easy]
 'The analyst wrote the report, but the manager rejected it.' is a ___ sentence.
    A. compound
    B. simple
    C. complex
    D. compound-complex
 
-19. [M9 Future Tense (will, be going to) | medium]
+19. [Future Tense (will, be going to) | medium]
 Which sentence is correct?
    A. Will she is at the meeting tomorrow?
    B. Is she will be at the meeting tomorrow?
    C. Does she will be at the meeting tomorrow?
    D. Will she be at the meeting tomorrow?
 
-20. [M8 Present Tense and Past Tense | hard]
+20. [Present Tense and Past Tense | hard]
 She ___ at home when I called.
    A. hasn't been
    B. didn't
    C. wasn't
    D. weren't
 
-21. [M8 Present Tense and Past Tense | easy]
+21. [Present Tense and Past Tense | easy]
 She ___ to campus every day.
    A. go
    B. goes
    C. going
    D. is go
 
-22. [M5 Articles, Demonstratives, Possessives, Quantifiers | hard]
+22. [Articles, Demonstratives, Possessives, Quantifiers | hard]
 In 'those three old routers', which is the HEAD and which is the determiner?
    A. those; routers
    B. old; three
    C. three; old
    D. routers; those
 
-23. [M8 Present Tense and Past Tense | medium]
+23. [Present Tense and Past Tense | medium]
 I have lived here ___ five years.
    A. for
    B. during
    C. ago
    D. since
 
-24. [M4 Subjects, Predicates, Objects, Complements, Adverbials | medium]
+24. [Subjects, Predicates, Objects, Complements, Adverbials | medium]
 In 'He told her the truth', 'her' is the ___.
    A. direct object
    B. subject complement
    C. adverbial
    D. indirect object
 
-25. [M1 Parts of Speech | easy]
+25. [Parts of Speech | easy]
 Which word is a conjunction in: 'I wanted to study, but I was tired.'?
    A. study
    B. wanted
    C. but
    D. tired
 
-26. [M2 Phrases | hard]
+26. [Phrases | hard]
 How many PPs are in 'a report about the new vulnerability in the login page'?
    A. 2
    B. 3
    C. 1
    D. 4
 
-27. [M4 Subjects, Predicates, Objects, Complements, Adverbials | easy]
+27. [Subjects, Predicates, Objects, Complements, Adverbials | easy]
 Which sentence has an indirect object?
    A. He sent an email.
    B. He emailed quickly.
    C. He sent me an email.
    D. He was tired.
 
-28. [M5 Articles, Demonstratives, Possessives, Quantifiers | medium]
+28. [Articles, Demonstratives, Possessives, Quantifiers | medium]
 Which sentence is correct?
    A. She gave me a lot of information.
    B. She gave me an information.
    C. She gave me a few informations.
    D. She gave me many informations.
 
-29. [M7 Types of Sentences | medium]
+29. [Types of Sentences | medium]
 Which is a comma splice?
    A. The scan failed. We restarted it.
    B. The scan failed, so we restarted it.
    C. The scan failed; we restarted it.
    D. The scan failed, we restarted it.
 
-30. [M4 Subjects, Predicates, Objects, Complements, Adverbials | medium]
+30. [Subjects, Predicates, Objects, Complements, Adverbials | medium]
 Which is the predicate? 'The students in the lab are practicing SQL injection.'
    A. The students in the lab
    B. in the lab
    C. SQL injection
    D. are practicing SQL injection
 
-31. [M9 Future Tense (will, be going to) | easy]
+31. [Future Tense (will, be going to) | easy]
 'I ___ be late.'
    A. am not will
    B. won't
    C. willn't
    D. don't will
 
-32. [M2 Phrases | medium]
+32. [Phrases | medium]
 In 'the old router', 'old' is the ___ of the noun phrase.
    A. modifier
    B. HEAD
    C. subject
    D. complement
 
-33. [M6 Subject-Verb Agreement | medium]
+33. [Subject-Verb Agreement | medium]
 Every student and every teacher ___ required to attend.
    A. were
    B. have been
    C. are
    D. is
 
-34. [M8 Present Tense and Past Tense | medium]
+34. [Present Tense and Past Tense | medium]
 When the manager arrived, the team ___ the patch.
    A. was already install
    B. had already installed
    C. has already installed
    D. already installs
 
-35. [M4 Subjects, Predicates, Objects, Complements, Adverbials | hard]
+35. [Subjects, Predicates, Objects, Complements, Adverbials | hard]
 In 'The delay made the team angry', 'angry' is the ___.
    A. object complement
    B. subject complement
    C. direct object
    D. adverbial
 
-36. [M3 Clauses | medium]
+36. [Clauses | medium]
 Which group contains only subordinators?
    A. because, if, while
    B. for, nor, yet
    C. and, but, or
    D. the, a, an
 
-37. [M5 Articles, Demonstratives, Possessives, Quantifiers | medium]
+37. [Articles, Demonstratives, Possessives, Quantifiers | medium]
 There are ___ bugs left; we can finish today. (positive)
    A. a little
    B. much
    C. a few
    D. little
 
-38. [M9 Future Tense (will, be going to) | medium]
+38. [Future Tense (will, be going to) | medium]
 If it ___ tomorrow, we will cancel the trip.
    A. rained
    B. will rain
    C. is raining
    D. rains
 
-39. [M6 Subject-Verb Agreement | easy]
+39. [Subject-Verb Agreement | easy]
 Both of the engineers ___ ready.
    A. was
    B. are
    C. has been
    D. is
 
-40. [M7 Types of Sentences | medium]
+40. [Types of Sentences | medium]
 Which is correct? 'It rained, ___ we stayed home.' (result)
    A. nor
    B. yet
    C. so
    D. for
 
-41. [M8 Present Tense and Past Tense | medium]
+41. [Present Tense and Past Tense | medium]
 Which sentence is correct?
    A. I knowing the answer.
    B. I knows the answer.
    C. I am knowing the answer.
    D. I know the answer.
 
-42. [M6 Subject-Verb Agreement | medium]
+42. [Subject-Verb Agreement | medium]
 The quality of these laptops ___ high.
    A. are
    B. have been
    C. is
    D. were
 
-43. [M6 Subject-Verb Agreement | medium]
+43. [Subject-Verb Agreement | medium]
 The manager, along with two engineers, ___ reviewing the logs.
    A. are
    B. is
    C. have been
    D. were
 
-44. [M9 Future Tense (will, be going to) | medium]
+44. [Future Tense (will, be going to) | medium]
 Which is correct?
    A. The number of users going increase.
    B. A number of users is going to increase.
    C. The number of users is going to increase.
    D. The number of users are going to increase.
 
-45. [M3 Clauses | hard]
+45. [Clauses | hard]
 How many clauses are in 'Because the login failed, she checked the logs, and she found the bug.'?
    A. 3
    B. 1
    C. 4
    D. 2
 
-46. [M1 Parts of Speech | medium]
+46. [Parts of Speech | medium]
 In 'The server is extremely slow', 'extremely' modifies the adjective 'slow'. It is a(n) ___.
    A. adverb
    B. adjective
    C. preposition
    D. noun
 
-47. [M2 Phrases | medium]
+47. [Phrases | medium]
 The constituency test that replaces a unit with it, she, they, or there is called ___.
    A. substitution
    B. coordination
    C. movement
    D. question
 
-48. [M3 Clauses | medium]
+48. [Clauses | medium]
 In 'Since the patch was released, errors dropped', 'since' is a ___.
    A. conjunction
    B. adjective
    C. preposition
    D. noun
 
-49. [M3 Clauses | medium]
+49. [Clauses | medium]
 'if you need help' in 'Call me if you need help' is a(n) ___ clause.
    A. adjective
    B. adverb
    C. noun
    D. independent
 
-50. [M2 Phrases | hard]
+50. [Phrases | hard]
 'The students in the library are studying.' What is the HEAD of the subject NP?
    A. in
    B. library
    C. are
    D. students
 
-51. [M7 Types of Sentences | medium]
+51. [Types of Sentences | medium]
 'I know that she is right.' is a ___ sentence.
    A. compound-complex
    B. simple
    C. compound
    D. complex
 
-52. [M3 Clauses | easy]
+52. [Clauses | easy]
 Which sentence contains an independent clause AND a dependent clause?
    A. She passed the exam.
    B. She passed because she studied.
    C. She studied hard.
    D. She passed and he failed.
 
-53. [M5 Articles, Demonstratives, Possessives, Quantifiers | easy]
+53. [Articles, Demonstratives, Possessives, Quantifiers | easy]
 ___ laptop here on my desk is new. (near, singular)
    A. That
    B. These
    C. Those
    D. This
 
-54. [M5 Articles, Demonstratives, Possessives, Quantifiers | medium]
+54. [Articles, Demonstratives, Possessives, Quantifiers | medium]
 Which sentence is correct?
    A. An honesty is a virtue.
    B. A honesty is a virtue.
@@ -380,7 +380,7 @@ Which sentence is correct?
    D. The honesty is a virtue.
 
 ==================================================
-ANSWER KEY
+ANSWER KEY (jangan dilihat sebelum menjawab)
 ==================================================
 
 1. D

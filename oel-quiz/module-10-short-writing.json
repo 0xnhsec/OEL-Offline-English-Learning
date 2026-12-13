@@ -1,0 +1,247 @@
+{
+  "title": "Stage 10: Short Writing (Final Evaluation)",
+  "language": "en",
+  "total": 15,
+  "questions": [
+    {
+      "id": 1,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Choose the best topic sentence for a paragraph about the benefits of daily exercise.",
+      "options": {
+        "A": "Daily exercise improves energy, mood, and long-term health.",
+        "B": "Exercise is a physical activity that people do.",
+        "C": "Many people dislike sports and prefer watching television.",
+        "D": "The gym near my house opens at six in the morning."
+      },
+      "answer": "A",
+      "trap": "Opsi A definisi umum; opsi C dan D detail yang tidak membuka topik manfaat.",
+      "explanation": "Topic sentence yang baik menyatakan ide utama yang spesifik dan bisa dikembangkan, bukan sekadar definisi atau detail acak."
+    },
+    {
+      "id": 2,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Choose the best combination: \"Sinta practiced every day. She won the national competition.\"",
+      "options": {
+        "A": "Sinta practiced every day she won the national competition.",
+        "B": "Sinta practiced every day, and she won the national competition.",
+        "C": "Sinta practiced every day, she won the national competition, because.",
+        "D": "Because Sinta practiced every day winning the national competition."
+      },
+      "answer": "B",
+      "trap": "Tanpa conjunction menjadi run-on; koma saja comma splice.",
+      "explanation": "Dua clause lengkap digabung sah dengan koma + 'and' karena hubungannya adalah hasil dari latihan."
+    },
+    {
+      "id": 3,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the transition that shows contrast: \"The trip was expensive. ___, it was worth every rupiah.\"",
+      "options": {
+        "A": "For example",
+        "B": "As a result",
+        "C": "However",
+        "D": "Meanwhile"
+      },
+      "answer": "C",
+      "trap": "'As a result' menyatakan akibat, 'for example' contoh, 'meanwhile' waktu bersamaan.",
+      "explanation": "'However' menandai kontras antara mahal dan tetap sepadan."
+    },
+    {
+      "id": 4,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Choose the transition that adds a supporting idea: \"Reading improves vocabulary. ___, it also trains concentration.\"",
+      "options": {
+        "A": "On the other hand",
+        "B": "In contrast",
+        "C": "Nevertheless",
+        "D": "Furthermore"
+      },
+      "answer": "D",
+      "trap": "'In contrast/nevertheless' akan membalikkan arah argumen.",
+      "explanation": "'Furthermore' menambahkan ide pendukung searah (manfaat lain), bukan kontras."
+    },
+    {
+      "id": 5,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the most concise revision: \"Due to the fact that the rain was very heavy, we made the decision to not go.\"",
+      "options": {
+        "A": "Because it rained heavily, we decided not to go.",
+        "B": "Because of the rain being heavy, we decided to stay not going.",
+        "C": "We made a decision due to the fact of heavy raining to not go.",
+        "D": "As a result of the heavy rain, the decision not to go was made by us."
+      },
+      "answer": "A",
+      "trap": "Opsi lain mempertahankan frasa boros atau berubah jadi pasif yang berbelit.",
+      "explanation": "Revisi paling singkat dan aktif: buang 'due to the fact that' menjadi 'because', dan 'made the decision to not go' menjadi 'decided not to go'."
+    },
+    {
+      "id": 6,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Which sentence does NOT belong in a paragraph about why students should read novels?",
+      "options": {
+        "A": "Novels expose readers to new vocabulary in context.",
+        "B": "My uncle bought a novel at a bookstore yesterday.",
+        "C": "Reading fiction can strengthen empathy for other people.",
+        "D": "Reading regularly builds a lifelong learning habit."
+      },
+      "answer": "B",
+      "trap": "Tiga kalimat lain masing-masing adalah alasan yang bisa dikembangkan.",
+      "explanation": "Kalimat tentang paman membeli buku adalah detail pribadi yang tidak mendukung argumen paragraf."
+    },
+    {
+      "id": 7,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Choose the best opening sentence for a short essay about saving water at school.",
+      "options": {
+        "A": "Water is H2O.",
+        "B": "Schools have bathrooms and taps.",
+        "C": "Every day, hundreds of liters of clean water are wasted in our school bathrooms.",
+        "D": "The school gate opens at seven."
+      },
+      "answer": "C",
+      "trap": "Opsi lain terlalu umum atau tidak berhubungan dengan penghematan air.",
+      "explanation": "Pembuka yang baik langsung menyentuh masalah/konteks esai dan mengundang rasa ingin tahu pembaca."
+    },
+    {
+      "id": 8,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the best concluding sentence for an essay arguing for school gardens.",
+      "options": {
+        "A": "School gardens were first planted long ago.",
+        "B": "The garden gate is green.",
+        "C": "Students like plants, maybe.",
+        "D": "In short, a school garden teaches responsibility, improves the environment, and feeds students, so every school should grow one."
+      },
+      "answer": "D",
+      "trap": "Opsi lain berhenti di tengah jalan tanpa menutup argumen.",
+      "explanation": "Kesimpulan yang baik merangkum alasan utama dan menutup dengan ajakan/penegasan, bukan fakta baru."
+    },
+    {
+      "id": 9,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the best sentence combining both facts with a relative clause: \"The library is near campus. It opens until midnight.\"",
+      "options": {
+        "A": "The library, which is near campus, opens until midnight.",
+        "B": "The library is near campus opens until midnight.",
+        "C": "The library opens until midnight near campus is which.",
+        "D": "Because the library is near campus opening until midnight."
+      },
+      "answer": "A",
+      "trap": "Opsi B run-on; opsi C urutan kata berantakan.",
+      "explanation": "Relative clause 'which is near campus' menyisipkan informasi tambahan tanpa memutus kalimat utama."
+    },
+    {
+      "id": 10,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "hard",
+      "question": "Which sentence has a clear pronoun reference?",
+      "options": {
+        "A": "When Budi met Andi, he smiled at the teacher.",
+        "B": "The teacher spoke to the students because they were confused.",
+        "C": "Andi met Budi yesterday, and he was very happy.",
+        "D": "Budi told Andi that he had won the scholarship."
+      },
+      "answer": "B",
+      "trap": "Ambiguitas pronoun adalah masalah kejelasan klasik: pembaca berhenti dan menebak.",
+      "explanation": "Pada opsi D, 'they' jelas merujuk ke 'the students' (satu-satunya kandidat jamak). Tiga lainnya ambigu siapa subjeknya."
+    },
+    {
+      "id": 11,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the clearest active revision: \"The report was finished by the team before the deadline.\"",
+      "options": {
+        "A": "Before the deadline, the finishing of the report was done by the team.",
+        "B": "The report's finishing was completed by the team prior to the deadline.",
+        "C": "The team finished the report before the deadline.",
+        "D": "By the team, the report was being finished before the deadline."
+      },
+      "answer": "C",
+      "trap": "Opsi lain mempertahankan pasif/nominalisasi yang berbelit tanpa menambah makna.",
+      "explanation": "Bentuk aktif lebih pendek, pelaku jelas di depan, dan waktunya tegas."
+    },
+    {
+      "id": 12,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Which detail best supports the topic sentence: \"Bali is a popular destination for international tourists.\"?",
+      "options": {
+        "A": "Bali is an island in Indonesia.",
+        "B": "The flight from Jakarta takes about two hours.",
+        "C": "Many Balinese people speak Indonesian.",
+        "D": "Millions of international visitors arrive on the island every year."
+      },
+      "answer": "D",
+      "trap": "Opsi B dan D fakta latar, bukan bukti popularitas.",
+      "explanation": "Detail pendukung yang baik bersifat spesifik dan terukur (angka kunjungan), bukan fakta umum yang bisa untuk pulau mana pun."
+    },
+    {
+      "id": 13,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "medium",
+      "question": "Choose the sentence without redundancy.",
+      "options": {
+        "A": "She nodded in agreement and smiled politely.",
+        "B": "Please repeat the same point again in the summary.",
+        "C": "Join together and combine the two ideas into one.",
+        "D": "Free gift for the first hundred visitors."
+      },
+      "answer": "A",
+      "trap": "Pleonasme klasik: again setelah repeat, together setelah join, dan free setelah gift semuanya mubazir.",
+      "explanation": "Tanpa pleonasme: 'repeat again', 'join together', dan 'free gift' punya kata berlebih yang tidak menambah makna. 'Nodded in agreement and smiled' bersih dan natural."
+    },
+    {
+      "id": 14,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "hard",
+      "question": "Which set of sentences is in the correct chronological order for a procedure text?",
+      "options": {
+        "A": "Finally, let it cool before serving. First, prepare the ingredients. Second, mix and knead the dough. Third, bake it for twenty minutes.",
+        "B": "First, prepare the ingredients. Second, mix and knead the dough. Third, bake it for twenty minutes. Finally, let it cool before serving.",
+        "C": "Second, mix and knead the dough. First, prepare the ingredients. Finally, let it cool before serving. Third, bake it for twenty minutes.",
+        "D": "Third, bake it for twenty minutes. First, prepare the ingredients. Finally, let it cool before serving. Second, mix and knead the dough."
+      },
+      "answer": "B",
+      "trap": "Urutan yang salah membuat langkah mustahil diikuti, misalnya mendinginkan sebelum memanggang.",
+      "explanation": "Penanda urutan harus kronologis: first, second, third, finally. Mengacaknya membuat pembaca tidak bisa mengikuti prosedur."
+    },
+    {
+      "id": 15,
+      "module": 10,
+      "topic": "Short Writing",
+      "difficulty": "easy",
+      "question": "Choose the best thesis sentence for an essay about online learning.",
+      "options": {
+        "A": "Online learning is learning that happens online.",
+        "B": "My laptop is black and heavy.",
+        "C": "Online learning saves commuting time and money, but it demands stronger self-discipline than classroom learning.",
+        "D": "Many students use the internet every day."
+      },
+      "answer": "C",
+      "trap": "Definisi dan fakta lepas bukan thesis karena tidak memihak.",
+      "explanation": "Thesis yang baik menyatakan posisi penulis sekaligus dua arah argumen (kelebihan + tantangan) yang akan dikembangkan di body paragraphs."
+    }
+  ]
+}

@@ -133,7 +133,7 @@ class TestAPI(unittest.TestCase):
         self.assertGreaterEqual(body["total"], 200)
 
     def test_module_detail(self):
-        res = self.client.get("/api/modules/module-06-subject-verb-agreement")
+        res = self.client.get("/api/modules/module-04-subject-verb-agreement")
         self.assertEqual(res.status_code, 200)
         body = res.json()
         self.assertEqual(body["count"], 25)

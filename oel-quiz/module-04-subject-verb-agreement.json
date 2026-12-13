@@ -1,5 +1,5 @@
 {
-  "title": "Module 6: Subject-Verb Agreement",
+  "title": "Stage 4: Subject-Verb Agreement",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "D",
       "trap": "Nama dibaca satu per satu.",
-      "explanation": "Dua subjek dengan 'and' = plural."
+      "explanation": "Dua subjek dengan 'and' = plural.",
+      "module": 4
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "C",
       "trap": "Everybody terdengar seperti banyak orang.",
-      "explanation": "Indefinite pronoun -body/-one = singular."
+      "explanation": "Indefinite pronoun -body/-one = singular.",
+      "module": 4
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "C",
       "trap": "Dianggap 'There are' secara refleks.",
-      "explanation": "Verb mengikuti noun setelah there: 'a bug'."
+      "explanation": "Verb mengikuti noun setelah there: 'a bug'.",
+      "module": 4
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "A",
       "trap": "'Here is' terdengar umum.",
-      "explanation": "Setelah here/there, verb cocok dengan noun yang mengikuti ('results')."
+      "explanation": "Setelah here/there, verb cocok dengan noun yang mengikuti ('results').",
+      "module": 4
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "D",
       "trap": "Akhiran -s membuat 'news' tampak plural.",
-      "explanation": "News, mathematics, linguistics = singular."
+      "explanation": "News, mathematics, linguistics = singular.",
+      "module": 4
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "B",
       "trap": "'options' di dekat verb.",
-      "explanation": "Neither (of) = singular."
+      "explanation": "Neither (of) = singular.",
+      "module": 4
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "Subjek pertama singular.",
-      "explanation": "Verb cocok dengan subjek terdekat."
+      "explanation": "Verb cocok dengan subjek terdekat.",
+      "module": 4
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "A",
       "trap": "Subjek pertama plural.",
-      "explanation": "Subjek terdekat 'engineer'."
+      "explanation": "Subjek terdekat 'engineer'.",
+      "module": 4
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "B",
       "trap": "'and' memicu plural.",
-      "explanation": "Satu orang dua peran = singular."
+      "explanation": "Satu orang dua peran = singular.",
+      "module": 4
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "B",
       "trap": "'Some' kadang singular.",
-      "explanation": "Some + plural noun = plural."
+      "explanation": "Some + plural noun = plural.",
+      "module": 4
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "D",
       "trap": "'All' dikira plural.",
-      "explanation": "Uncountable = singular."
+      "explanation": "Uncountable = singular.",
+      "module": 4
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "C",
       "trap": "'have' umum di pemakaian modern.",
-      "explanation": "Handout: formal singular; modern 'have' umum."
+      "explanation": "Handout: formal singular; modern 'have' umum.",
+      "module": 4
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "A",
       "trap": "Collective noun dianggap plural.",
-      "explanation": "Satu unit = singular."
+      "explanation": "Satu unit = singular.",
+      "module": 4
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "C",
       "trap": "'days' dekat verb.",
-      "explanation": "Gerund subject = singular."
+      "explanation": "Gerund subject = singular.",
+      "module": 4
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "A",
       "trap": "'we' dikira subjek plural.",
-      "explanation": "Clause subject = singular."
+      "explanation": "Clause subject = singular.",
+      "module": 4
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "D",
       "trap": "'experiment' tunggal.",
-      "explanation": "HEAD 'results' plural."
+      "explanation": "HEAD 'results' plural.",
+      "module": 4
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "D",
       "trap": "Akhiran -s.",
-      "explanation": "Linguistics singular."
+      "explanation": "Linguistics singular.",
+      "module": 4
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "A",
       "trap": "Terlihat singular.",
-      "explanation": "'The police' = plural."
+      "explanation": "'The police' = plural.",
+      "module": 4
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "A",
       "trap": "Collective noun biasanya singular.",
-      "explanation": "Ketika anggota bertindak sendiri-sendiri, verb plural (gaya British)."
+      "explanation": "Ketika anggota bertindak sendiri-sendiri, verb plural (gaya British).",
+      "module": 4
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "B",
       "trap": "Terlihat plural.",
-      "explanation": "Jarak/waktu/uang = singular."
+      "explanation": "Jarak/waktu/uang = singular.",
+      "module": 4
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "C",
       "trap": "'one' singular.",
-      "explanation": "Relative clause ikut antecedent 'students'."
+      "explanation": "Relative clause ikut antecedent 'students'.",
+      "module": 4
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "C",
       "trap": "Terlihat sama persis dengan soal sebelumnya.",
-      "explanation": "'The only one' mengubah antecedent menjadi singular, jadi 'is'."
+      "explanation": "'The only one' mengubah antecedent menjadi singular, jadi 'is'.",
+      "module": 4
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "D",
       "trap": "'glasses' plural.",
-      "explanation": "HEAD 'pair' singular."
+      "explanation": "HEAD 'pair' singular.",
+      "module": 4
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "D",
       "trap": "'requirements' dekat verb.",
-      "explanation": "Subjek 'list' singular."
+      "explanation": "Subjek 'list' singular.",
+      "module": 4
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "C",
       "trap": "Interrupter menyesatkan.",
-      "explanation": "HEAD 'cost' singular."
+      "explanation": "HEAD 'cost' singular.",
+      "module": 4
     }
   ]
 }

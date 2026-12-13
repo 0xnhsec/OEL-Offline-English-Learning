@@ -1,0 +1,327 @@
+{
+  "title": "Stage 7: Active and Passive Voice",
+  "language": "en",
+  "total": 20,
+  "questions": [
+    {
+      "id": 1,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "Which sentence is in the passive voice?",
+      "options": {
+        "A": "The gate was closed by the guards at six.",
+        "B": "The guards closed the gate at six.",
+        "C": "The guards close the gate at six.",
+        "D": "The gate closes at six."
+      },
+      "answer": "A",
+      "trap": "'closed' pada opsi A terdengar pasif, padahal itu active past.",
+      "explanation": "Passive = be + past participle, dan subjek (the gate) menerima aksi. 'was closed' adalah past simple passive."
+    },
+    {
+      "id": 2,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "The reports ___ every Monday morning.",
+      "options": {
+        "A": "checks",
+        "B": "are checked",
+        "C": "checked",
+        "D": "is checking"
+      },
+      "answer": "B",
+      "trap": "'checked' saja bukan bentuk pasif; pasif selalu butuh be.",
+      "explanation": "Subjek jamak 'reports' + rutinitas (present simple) = 'are checked'."
+    },
+    {
+      "id": 3,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "The bridge ___ in 1998 by Dutch engineers.",
+      "options": {
+        "A": "built",
+        "B": "has built",
+        "C": "was built",
+        "D": "builds"
+      },
+      "answer": "C",
+      "trap": "'has built' adalah active perfect; jembatan tidak bisa membangun dirinya sendiri.",
+      "explanation": "Kejadian selesai di waktu lampau spesifik (1998) = past simple passive: was + built."
+    },
+    {
+      "id": 4,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "The exam results ___ tomorrow at noon.",
+      "options": {
+        "A": "will announce",
+        "B": "announce",
+        "C": "be announcing",
+        "D": "will be announced"
+      },
+      "answer": "D",
+      "trap": "'will announce' active; hasilnya tidak mengumumkan apa pun.",
+      "explanation": "Future passive: will + be + past participle. Subjek 'results' menerima aksi mengumumkan."
+    },
+    {
+      "id": 5,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "Passive voice of: \"Someone has stolen my bike.\"",
+      "options": {
+        "A": "My bike has been stolen.",
+        "B": "My bike is steal.",
+        "C": "My bike has stolen.",
+        "D": "My bike was been stolen."
+      },
+      "answer": "A",
+      "trap": "'has stolen' tanpa 'been' tetap active.",
+      "explanation": "Present perfect passive: has/have + been + past participle. Objek aktif ('my bike') menjadi subjek pasif."
+    },
+    {
+      "id": 6,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "\"You must finish this form today\" menjadi pasif: \"This form ___ today.\"",
+      "options": {
+        "A": "must finish",
+        "B": "must be finished",
+        "C": "is must finished",
+        "D": "must be finish"
+      },
+      "answer": "B",
+      "trap": "'must be finish' salah karena setelah be harus past participle, bukan base verb.",
+      "explanation": "Modal passive: modal + be + past participle, jadi 'must be finished'."
+    },
+    {
+      "id": 7,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "The letter was ___ by Sinta yesterday.",
+      "options": {
+        "A": "wrote",
+        "B": "writing",
+        "C": "written",
+        "D": "writes"
+      },
+      "answer": "C",
+      "trap": "'wrote' adalah past tense, bukan past participle.",
+      "explanation": "Setelah was, bentuk yang dibutuhkan adalah past participle: written (write-wrote-written)."
+    },
+    {
+      "id": 8,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "Why is there no 'by...' phrase in: \"The window was broken last night\"?",
+      "options": {
+        "A": "Passive sentences cannot have an agent.",
+        "B": "'by' is only used in present tense.",
+        "C": "The window broke itself.",
+        "D": "The doer is unknown or not important."
+      },
+      "answer": "D",
+      "trap": "Passive tanpa agen itu normal dan sangat sering di berita.",
+      "explanation": "Frasa agen 'by...' boleh dihilangkan saat pelaku tidak diketahui atau tidak penting. Sisa kalimatnya tetap pasif yang sah."
+    },
+    {
+      "id": 9,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "Passive voice of: \"The teacher explained the rule.\"",
+      "options": {
+        "A": "The rule was explained by the teacher.",
+        "B": "The rule explained by the teacher.",
+        "C": "The rule is explained by the teacher yesterday.",
+        "D": "The rule was explain by the teacher."
+      },
+      "answer": "A",
+      "trap": "'is explained' mengubah waktu menjadi sekarang; 'was explain' memakai base verb setelah was.",
+      "explanation": "Makna lampau dipertahankan: was + explained. Objek aktif menjadi subjek pasif."
+    },
+    {
+      "id": 10,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "Passive question: \"Was the door locked?\" — bentuk aktifnya adalah ...",
+      "options": {
+        "A": "Does someone lock the door?",
+        "B": "Did someone lock the door?",
+        "C": "Someone locks the door?",
+        "D": "Is someone locking the door?"
+      },
+      "answer": "B",
+      "trap": "'Does someone lock' mengubah waktu ke present.",
+      "explanation": "'Was ... locked?' adalah past simple passive, jadi aktifnya past simple question: Did + lock."
+    },
+    {
+      "id": 11,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "\"They are painting the classroom now\" menjadi pasif: \"The classroom ___ now.\"",
+      "options": {
+        "A": "is paint",
+        "B": "being paint",
+        "C": "is being painted",
+        "D": "was being painted"
+      },
+      "answer": "C",
+      "trap": "'was being painted' berarti lampau, padahal markers-nya 'now'.",
+      "explanation": "Present continuous passive: is/are + being + past participle, karena aksi sedang berlangsung sekarang."
+    },
+    {
+      "id": 12,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "hard",
+      "question": "\"Someone was cleaning the room at nine last night\" menjadi pasif: \"The room ___ at nine last night.\"",
+      "options": {
+        "A": "is being cleaned",
+        "B": "was cleaned now",
+        "C": "has being cleaned",
+        "D": "was being cleaned"
+      },
+      "answer": "D",
+      "trap": "'was cleaned' (past simple) kehilangan nuansa sedang berlangsungnya.",
+      "explanation": "Past continuous passive: was/were + being + past participle, untuk aksi yang sedang berlangsung di waktu lampau."
+    },
+    {
+      "id": 13,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "The vase was ___ by the black cat.",
+      "options": {
+        "A": "broken",
+        "B": "broke",
+        "C": "breaks",
+        "D": "breaking"
+      },
+      "answer": "A",
+      "trap": "'broke' adalah past tense; setelah was selalu past participle.",
+      "explanation": "Past participle dari break adalah broken: break-broke-broken."
+    },
+    {
+      "id": 14,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "\"They gave Ana a prize\" menjadi pasif. Pilihan yang benar:",
+      "options": {
+        "A": "Ana was been given a prize.",
+        "B": "Ana was given a prize.",
+        "C": "Ana gave a prize to them.",
+        "D": "A prize given Ana."
+      },
+      "answer": "B",
+      "trap": "'was been given' menggandakan auxilary; bentuknya hanya satu.",
+      "explanation": "Penerima (Ana) bisa menjadi subjek pasif: was + given + prize."
+    },
+    {
+      "id": 15,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "Choose the correct passive infinitive: \"The car needs ___.\"",
+      "options": {
+        "A": "to washed",
+        "B": "to being washed",
+        "C": "to be washed",
+        "D": "to wash"
+      },
+      "answer": "C",
+      "trap": "'to being washed' mencampur gerund ke dalam infinitive.",
+      "explanation": "Passive infinitive: to + be + past participle, sama seperti pola modal passive."
+    },
+    {
+      "id": 16,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "Choose the correct passive sentence.",
+      "options": {
+        "A": "The letters is delivered every morning.",
+        "B": "Delivered are the letters every morning.",
+        "C": "The letters are deliver every morning.",
+        "D": "The letters are delivered every morning."
+      },
+      "answer": "D",
+      "trap": "'is delivered' salah agreement untuk subjek jamak.",
+      "explanation": "Subjek jamak 'letters' memakai 'are' + past participle 'delivered'. Rutinitas = present simple passive."
+    },
+    {
+      "id": 17,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "\"I wrote the report\" menjadi pasif: \"The report was written ___.\"",
+      "options": {
+        "A": "by me",
+        "B": "by I",
+        "C": "by my",
+        "D": "with me"
+      },
+      "answer": "A",
+      "trap": "'by I' salah karena setelah preposisi selalu object pronoun.",
+      "explanation": "Agen orang pertama untuk subjek 'I' adalah 'me' setelah preposisi by: by me."
+    },
+    {
+      "id": 18,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "hard",
+      "question": "\"The manager will have finished the audit by Friday\" menjadi pasif: \"The audit ___ by Friday.\"",
+      "options": {
+        "A": "will have finished",
+        "B": "will have been finished",
+        "C": "will be finish",
+        "D": "is have been finished"
+      },
+      "answer": "B",
+      "trap": "'will have finished' adalah active perfect; audit tidak menyelesaikan dirinya.",
+      "explanation": "Future perfect passive: will have been + past participle, mempertahankan batas waktu 'by Friday'."
+    },
+    {
+      "id": 19,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "easy",
+      "question": "Which sentence is NOT passive?",
+      "options": {
+        "A": "The roads were repaired last year.",
+        "B": "The winner will be announced tomorrow.",
+        "C": "The committee will announce the winner.",
+        "D": "Fresh bread is baked here every day."
+      },
+      "answer": "C",
+      "trap": "Dua opsi lain memakai be + past participle, ciri pasif.",
+      "explanation": "'will announce' adalah active future: subjek 'the committee' melakukan aksi."
+    },
+    {
+      "id": 20,
+      "module": 7,
+      "topic": "Active and Passive Voice",
+      "difficulty": "medium",
+      "question": "\"The new library was opened ___ the governor last week.\"",
+      "options": {
+        "A": "with",
+        "B": "from",
+        "C": "for",
+        "D": "by"
+      },
+      "answer": "D",
+      "trap": "'with' berarti bersama/alat, bukan pelaku pasif.",
+      "explanation": "Agen pasif dalam kalimat formal diperkenalkan dengan preposisi 'by'."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-MODULE 3: CLAUSES
+STAGE 3: SENTENCES AND CLAUSES
 Choose the best answer (A-D).
 
 1. [Clauses | easy]
@@ -177,7 +177,7 @@ Which sentence contains a PHRASE but NO dependent clause?
    D. She left after the meeting.
 
 ==================================================
-ANSWER KEY
+ANSWER KEY (jangan dilihat sebelum menjawab)
 ==================================================
 
 1. D

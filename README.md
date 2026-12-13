@@ -17,9 +17,29 @@ Halaman utama menampilkan dua kartu: **Learn 101** (bank soal + pembahasan) dan 
 | **Home** | Dua kartu utama: Learn 101 (login → dashboard) dan Speaking & Listening |
 | **Listen** | Upload `.txt`/`.md`/`.srt` atau tempel teks → otomatis dipotong jadi shadowing chunks (1–2 kalimat, ±30 kata) **atau centang “baca utuh” untuk membaca seluruh teks tanpa dipotong** → dengarkan per chunk/utuh dengan highlight kata-per-kata, rate 0.5×–1.5×, **pitch 0.85×–1.15×**, engine piper/gtts |
 | **Practice** | Rekam suara mic → speech-to-text → bandingkan dengan chunk acuan (diff warna: persis/beda/terlewat/tambahan) → putar ulang rekamanmu + lihat level audio → minta koreksi lokal (Fix / Why / Try) → simpan ke error log |
-| **Learn 101** | Halaman khusus `/learn`: login/daftar akun lokal → dashboard berisi progres, modul soal (10 set, 279 soal), leaderboard dengan foto profil, dan quick actions |
+| **Learn 101** | Halaman khusus `/learn`: login/daftar akun lokal → dashboard berisi progres, kurikulum soal bertahap Stage 1–10 + final exam (14 set, 354 soal), leaderboard dengan foto profil, dan quick actions |
 | **Study** | Upload/tempel practice set **TXT atau JSON** + answer key → kerjakan soal satu per satu → cek jawaban + pembahasan (Why/Trap) → skor, **best score**, dan progres tersimpan. Tombol **Reset** mengosongkan progres set itu. Tersedia tombol “Muat contoh” (12 soal) |
 | **Settings** | Pilih engine TTS/STT, pitch & kecepatan baca, input mikrofon, jumlah kalimat/kata per chunk, dump status engine |
+
+## Kurikulum Learn 101 — Stage 1–10
+
+Bank soal di `oel-quiz/` disusun mengikuti tahapan berikut. Modul lama yang sudah ada dipetakan ke tahap yang sesuai (artikel/demonstratif/possessive masuk Stage 1 sebagai lanjutan determiners; types of sentences dan subjects/predicates masuk Stage 3 sebagai lanjutan), dan materi yang belum ada dibuatkan modul baru.
+
+| Tahap | Materi | Prioritas | Set soal |
+|---|---|---|---|
+| 1 | Parts of Speech | Fondasi | `module-01-parts-of-speech` · `module-01b-articles-demonstratives-possessives` |
+| 2 | Phrases | Fondasi | `module-02-phrases` |
+| 3 | Sentences and Clauses | Fondasi | `module-03-sentences-and-clauses` · `module-03b-types-of-sentences` · `module-03c-subjects-predicates-objects-complements-adverbials` |
+| 4 | Subject-Verb Agreement | Tinggi | `module-04-subject-verb-agreement` |
+| 5 | Present and Past Tenses | Tinggi | `module-05-present-and-past-tenses` |
+| 6 | Future Forms | Sedang | `module-06-future-forms` |
+| 7 | Active and Passive Voice | Tinggi | `module-07-active-and-passive-voice` (baru) |
+| 8 | Parallel Structure | Tinggi | `module-08-parallel-structure` (baru) |
+| 9 | Mixed Written Expression & Error Correction | Latihan integrasi | `module-09-mixed-written-expression` (baru) |
+| 10 | Short Writing | Evaluasi akhir | `module-10-short-writing` (baru) |
+| — | Final Exam (mixed) | Evaluasi akhir | `module-11-final-exam-mixed` |
+
+Setiap set berisi soal pilihan ganda dengan kunci, **Why**, dan **Trap**. Stage 10 memakai format evaluasi menulis (kalimat utama, transisi, kombinasi kalimat, revisi ringkas, urutan teks) dalam bentuk pilihan ganda agar bisa dinilai otomatis di Study.
 
 ## Menjalankan
 
@@ -133,7 +153,7 @@ eng/coach.py         koreksi lokal: feedback dijawab engine aturan grammar (bent
 static/              HTML/CSS/JS vanilla — Home + 4 tab, tema dark/light, animasi, highlight playback, diff
 static/learn.*       halaman Learn 101: login, dashboard, modul, leaderboard, bio, foto profil
 static/assets/       wallpaper hasil optimasi + ikon OEL.png + avatar legenda ayang.png
-oel-quiz/            bank soal bawaan (10 JSON: 9 modul + exam campuran, 279 soal)
+oel-quiz/            bank soal bawaan kurikulum Stage 1-10 + final exam (14 JSON, 354 soal)
 Assets/              gambar sumber (bg.jpg, learn.jpg, listen.jpg, ayang.png)
 OEL.png              ikon aplikasi 1254×1254 (dipakai di README, favicon & rail logo)
 tests/               unit/API test (unittest) + e2e.py (Selenium/Firefox headless)
@@ -162,7 +182,7 @@ Klik kartu **Learn 101** di Home → halaman `/learn`:
 
 - **Login lokal** (username + password). Akun default: `user` / `user`.
 - **Buat akun baru** langsung dari tab “Buat akun” — password di-hash PBKDF2-SHA256 (200k rounds + salt), data di `.users.json`.
-- **Dashboard** berisi: poin, akurasi, set dikerjakan, daftar 10 modul (klik → buka di Study), leaderboard, dan quick actions.
+- **Dashboard** berisi: poin, akurasi, set dikerjakan, daftar modul kurikulum Stage 1–10 + final exam (klik → buka di Study), leaderboard, dan quick actions.
 - **Avatar user** di rail kiri: hover untuk melihat nama, poin, set, tombol **Ganti foto / Hapus**, dan tombol keluar.
 - Progres dikirim otomatis ke server saat jawaban dicek di Study (butuh login), dan server menyimpan **best score** per set.
 

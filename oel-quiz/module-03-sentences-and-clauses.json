@@ -1,5 +1,5 @@
 {
-  "title": "Module 3: Clauses",
+  "title": "Stage 3: Sentences and Clauses",
   "language": "en",
   "total": 25,
   "questions": [
@@ -16,7 +16,8 @@
       },
       "answer": "D",
       "trap": "Frasa juga bisa panjang.",
-      "explanation": "Klausa = SUBJECT + PREDICATE dengan finite verb."
+      "explanation": "Klausa = SUBJECT + PREDICATE dengan finite verb.",
+      "module": 3
     },
     {
       "id": 2,
@@ -31,7 +32,8 @@
       },
       "answer": "C",
       "trap": "Semua mengandung 'the scan'.",
-      "explanation": "Hanya yang pikirannya lengkap dan bisa berdiri sendiri."
+      "explanation": "Hanya yang pikirannya lengkap dan bisa berdiri sendiri.",
+      "module": 3
     },
     {
       "id": 3,
@@ -46,7 +48,8 @@
       },
       "answer": "C",
       "trap": "Semua punya subjek dan verb.",
-      "explanation": "Subordinator 'although' membuat pikirannya tak lengkap."
+      "explanation": "Subordinator 'although' membuat pikirannya tak lengkap.",
+      "module": 3
     },
     {
       "id": 4,
@@ -61,7 +64,8 @@
       },
       "answer": "D",
       "trap": "FANBOYS dikira subordinator.",
-      "explanation": "and/but/so = coordinating. 'although' = subordinating."
+      "explanation": "and/but/so = coordinating. 'although' = subordinating.",
+      "module": 3
     },
     {
       "id": 5,
@@ -76,7 +80,8 @@
       },
       "answer": "D",
       "trap": "Hanya satu subjek tersorot.",
-      "explanation": "Dua subject + finite verb: server crashed, team restarted."
+      "explanation": "Dua subject + finite verb: server crashed, team restarted.",
+      "module": 3
     },
     {
       "id": 6,
@@ -91,7 +96,8 @@
       },
       "answer": "A",
       "trap": "Diawali kata seperti subordinator.",
-      "explanation": "Tidak ada subject + finite verb; PP biasa."
+      "explanation": "Tidak ada subject + finite verb; PP biasa.",
+      "module": 3
     },
     {
       "id": 7,
@@ -106,7 +112,8 @@
       },
       "answer": "B",
       "trap": "Mirip dengan soal sebelumnya.",
-      "explanation": "Ada subject 'the meeting' + finite verb 'ended' + subordinator 'after'."
+      "explanation": "Ada subject 'the meeting' + finite verb 'ended' + subordinator 'after'.",
+      "module": 3
     },
     {
       "id": 8,
@@ -121,7 +128,8 @@
       },
       "answer": "C",
       "trap": "Dikira karena kurang unsur.",
-      "explanation": "Subjek dan verb ada; subordinator yang membuatnya bergantung."
+      "explanation": "Subjek dan verb ada; subordinator yang membuatnya bergantung.",
+      "module": 3
     },
     {
       "id": 9,
@@ -136,7 +144,8 @@
       },
       "answer": "A",
       "trap": "Mengikuti verb, dikira adverb.",
-      "explanation": "Ia menjadi objek 'heard'; fungsi noun."
+      "explanation": "Ia menjadi objek 'heard'; fungsi noun.",
+      "module": 3
     },
     {
       "id": 10,
@@ -151,7 +160,8 @@
       },
       "answer": "A",
       "trap": "Mengandung finite verb 'found'.",
-      "explanation": "Menerangkan noun 'analyst' = adjective clause."
+      "explanation": "Menerangkan noun 'analyst' = adjective clause.",
+      "module": 3
     },
     {
       "id": 11,
@@ -166,7 +176,8 @@
       },
       "answer": "C",
       "trap": "Ada subjek dan verb.",
-      "explanation": "Menjawab 'kapan?' = adverb clause (waktu)."
+      "explanation": "Menjawab 'kapan?' = adverb clause (waktu).",
+      "module": 3
     },
     {
       "id": 12,
@@ -181,7 +192,8 @@
       },
       "answer": "C",
       "trap": "Dikira kurang unsur gramatikal.",
-      "explanation": "Subordinator membuat pikiran menggantung."
+      "explanation": "Subordinator membuat pikiran menggantung.",
+      "module": 3
     },
     {
       "id": 13,
@@ -196,7 +208,8 @@
       },
       "answer": "B",
       "trap": "Subordinator tidak terlihat.",
-      "explanation": "Tambahan 'because' mengubah status."
+      "explanation": "Tambahan 'because' mengubah status.",
+      "module": 3
     },
     {
       "id": 14,
@@ -211,7 +224,8 @@
       },
       "answer": "B",
       "trap": "'crash' paling dekat.",
-      "explanation": "Adjective clause menerangkan antecedent 'bug'."
+      "explanation": "Adjective clause menerangkan antecedent 'bug'.",
+      "module": 3
     },
     {
       "id": 15,
@@ -226,7 +240,8 @@
       },
       "answer": "B",
       "trap": "'We stayed' terlihat dulu.",
-      "explanation": "Dependent clause: 'because it was raining'."
+      "explanation": "Dependent clause: 'because it was raining'.",
+      "module": 3
     },
     {
       "id": 16,
@@ -241,7 +256,8 @@
       },
       "answer": "D",
       "trap": "Dikira boleh langsung disambung.",
-      "explanation": "Dependent di depan diikuti koma lalu klausa utama."
+      "explanation": "Dependent di depan diikuti koma lalu klausa utama.",
+      "module": 3
     },
     {
       "id": 17,
@@ -256,7 +272,8 @@
       },
       "answer": "C",
       "trap": "'when' di awal.",
-      "explanation": "Subjek = NP 'the new analyst'."
+      "explanation": "Subjek = NP 'the new analyst'.",
+      "module": 3
     },
     {
       "id": 18,
@@ -271,7 +288,8 @@
       },
       "answer": "B",
       "trap": "Terdengar abstrak.",
-      "explanation": "Finite verb berubah menurut tense dan subjek."
+      "explanation": "Finite verb berubah menurut tense dan subjek.",
+      "module": 3
     },
     {
       "id": 19,
@@ -286,7 +304,8 @@
       },
       "answer": "D",
       "trap": "'What she said' tampak seperti objek karena ada kata kerja 'said'.",
-      "explanation": "'What she said' punya subjek + finite verb dan berfungsi sebagai subjek kalimat = noun clause."
+      "explanation": "'What she said' punya subjek + finite verb dan berfungsi sebagai subjek kalimat = noun clause.",
+      "module": 3
     },
     {
       "id": 20,
@@ -301,7 +320,8 @@
       },
       "answer": "C",
       "trap": "Opsi lain imperatif/pendek.",
-      "explanation": "Subordinator 'Unless' membuat klausa belum selesai."
+      "explanation": "Subordinator 'Unless' membuat klausa belum selesai.",
+      "module": 3
     },
     {
       "id": 21,
@@ -316,7 +336,8 @@
       },
       "answer": "C",
       "trap": "Semua kata tanya/penghubung.",
-      "explanation": "Relative pronoun (who, which, that) memulai adjective clause."
+      "explanation": "Relative pronoun (who, which, that) memulai adjective clause.",
+      "module": 3
     },
     {
       "id": 22,
@@ -331,7 +352,8 @@
       },
       "answer": "A",
       "trap": "'whether' terlihat seperti kata biasa.",
-      "explanation": "'whether the update is safe' = objek dari 'wonder'."
+      "explanation": "'whether the update is safe' = objek dari 'wonder'.",
+      "module": 3
     },
     {
       "id": 23,
@@ -346,7 +368,8 @@
       },
       "answer": "D",
       "trap": "Panjang dan terlihat lengkap.",
-      "explanation": "Tidak ada subject + finite verb."
+      "explanation": "Tidak ada subject + finite verb.",
+      "module": 3
     },
     {
       "id": 24,
@@ -361,7 +384,8 @@
       },
       "answer": "D",
       "trap": "Hanya terlihat 'because'.",
-      "explanation": "Noun clause 'that she left...' berisi adverb clause 'because she was tired'."
+      "explanation": "Noun clause 'that she left...' berisi adverb clause 'because she was tired'.",
+      "module": 3
     },
     {
       "id": 25,
@@ -376,7 +400,8 @@
       },
       "answer": "D",
       "trap": "Semua memakai 'after/when'.",
-      "explanation": "'after the meeting' = PP."
+      "explanation": "'after the meeting' = PP.",
+      "module": 3
     }
   ]
 }
