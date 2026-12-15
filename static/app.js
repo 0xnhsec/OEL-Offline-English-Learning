@@ -736,6 +736,7 @@ function saveStudyProgress() {
   try {
     localStorage.setItem(studyStoreKey(s.title, s.meta.count), JSON.stringify({
       answers: s.answers, revealed: s.revealed, index: s.index, best: s.best || 0,
+      startedAt: s.startedAt || Date.now(),
     }));
   } catch (_) {}
 }
@@ -752,9 +753,10 @@ function studyCorrectCount() {
 function setStudy(data) {
   state.study = {
     title: data.title, questions: data.questions, index: 0,
-    answers: {}, revealed: {}, best: 0, meta: data,
+    answers: {}, revealed: {}, best: 0, meta: data, startedAt: Date.now(),
   };
   const saved = loadStudyProgress(data.title, data.count);
+  if (saved && saved.startedAt) state.study.startedAt = saved.startedAt;
   if (saved && saved.answers) {
     state.study.answers = saved.answers;
     state.study.revealed = saved.revealed || {};
@@ -881,6 +883,9 @@ function studyCheck() {
   renderStudyQuestion();
   saveStudyProgress();
   postStudyProgress();
+  const ok = Boolean(q.answer) && s.answers[q.n] === q.answer;
+  if (studyAllDone()) showCompletionPopup();
+  else showAnswerPopup(q, s.answers[q.n], ok);
 }
 
 function postStudyProgress() {
@@ -894,6 +899,203 @@ function postStudyProgress() {
   }).catch(() => {});
 }
 
+/* ─────────────────── popup hasil: benar / salah / selesai ─────────────────── */
+const STUDY_PRAISE = ["Benar!", "Tepat sekali!", "Nailed it!", "Manis, jawabanmu kena."];
+
+function studyWrong() {
+  const s = state.study;
+  const wrong = [];
+  s.questions.forEach((q, i) => {
+    if (q.answer && s.revealed[q.n] && s.answers[q.n] !== q.answer) wrong.push({ q, i });
+  });
+  return wrong;
+}
+
+function studyAllDone() {
+  const s = state.study;
+  return s.questions.length > 0 && s.questions.every((q) => s.revealed[q.n]);
+}
+
+function studyNextTarget() {
+  const s = state.study;
+  if (s.index < s.questions.length - 1) return s.index + 1;
+  const pending = s.questions.findIndex((q) => !s.revealed[q.n]);
+  return pending >= 0 ? pending : s.index;
+}
+
+function fmtDuration(ms) {
+  const sec = Math.max(0, Math.round(ms / 1000));
+  if (sec < 60) return `${sec} detik`;
+  const min = Math.floor(sec / 60);
+  return `${min} menit ${sec % 60} detik`;
+}
+
+function spawnStudyParticles() {
+  const box = $("studyPopParticles");
+  box.innerHTML = "";
+  for (let i = 0; i < 18; i += 1) {
+    const dot = document.createElement("i");
+    const angle = (i / 18) * Math.PI * 2;
+    const dist = 70 + Math.random() * 70;
+    dot.style.setProperty("--tx", `${Math.cos(angle) * dist}px`);
+    dot.style.setProperty("--ty", `${Math.sin(angle) * dist - 30}px`);
+    dot.style.setProperty("--rot", `${Math.random() * 260 - 130}deg`);
+    dot.style.animationDelay = `${Math.random() * 0.12}s`;
+    box.appendChild(dot);
+  }
+}
+
+function showStudyPopup({ tone, icon, kicker, title, bodyHtml, actions }) {
+  const modal = $("studyModal");
+  const card = $("studyPopCard");
+  card.classList.toggle("wrong", tone === "bad");
+  card.classList.toggle("done", tone === "done");
+  const iconEl = $("studyPopIcon");
+  iconEl.textContent = icon;
+  iconEl.className = `study-pop-icon ${tone}`;
+  // restart animasi ikon
+  iconEl.style.animation = "none";
+  void iconEl.offsetWidth;
+  iconEl.style.animation = "";
+  $("studyPopKicker").textContent = kicker;
+  $("studyPopTitle").textContent = title;
+  $("studyPopBody").innerHTML = bodyHtml;
+  const actionBox = $("studyPopActions");
+  actionBox.innerHTML = "";
+  for (const action of actions) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `btn ${action.kind === "primary" ? "primary" : "ghost"}`;
+    btn.textContent = action.label;
+    if (action.id) btn.id = action.id;
+    btn.addEventListener("click", () => action.onClick());
+    actionBox.appendChild(btn);
+  }
+  $("studyPopParticles").innerHTML = "";
+  if (tone === "ok" || tone === "done") spawnStudyParticles();
+  modal.hidden = false;
+  document.body.classList.add("study-modal-open");
+  const fill = $("studyPopBody").querySelector(".study-pop-bar i");
+  if (fill) requestAnimationFrame(() => { fill.style.width = fill.dataset.w + "%"; });
+  const primary = actionBox.querySelector(".btn.primary") || actionBox.querySelector(".btn");
+  if (primary) primary.focus();
+}
+
+function closeStudyPopup() {
+  $("studyModal").hidden = true;
+  document.body.classList.remove("study-modal-open");
+}
+
+function studyPopupWhyTrap(q) {
+  let html = "";
+  if (q.why) html += `<p><b>Why:</b> ${esc(q.why)}</p>`;
+  if (q.trap) html += `<p class="study-pop-trap"><b>Trap:</b> ${esc(q.trap)}</p>`;
+  return html;
+}
+
+function showAnswerPopup(q, chosen, ok) {
+  const s = state.study;
+  const correctText = q.answer && q.options[q.answer] ? ` ${esc(q.options[q.answer])}.` : "";
+  const nextLabel = s.index < s.questions.length - 1 ? "Soal berikutnya →" : "Ke soal berikutnya →";
+  const goNext = () => {
+    closeStudyPopup();
+    if (studyAllDone()) showCompletionPopup();
+    else studyGo(studyNextTarget());
+  };
+  if (!q.answer) {
+    showStudyPopup({
+      tone: "muted", icon: "?", kicker: `soal ${q.n} · tanpa kunci`,
+      title: "Belum ada kuncinya",
+      bodyHtml: `<p>File soal ini tidak membawa kunci jawaban, jadi belum bisa dinilai otomatis.</p>${studyPopupWhyTrap(q)}`,
+      actions: [{ label: nextLabel, kind: "primary", onClick: goNext },
+                { label: "Tutup", kind: "ghost", onClick: closeStudyPopup }],
+    });
+    return;
+  }
+  if (ok) {
+    showStudyPopup({
+      tone: "ok", icon: "✓", kicker: `soal ${q.n} dari ${s.questions.length}`,
+      title: STUDY_PRAISE[q.n % STUDY_PRAISE.length],
+      bodyHtml: `<p>Jawabanmu <b>${esc(chosen)}.${correctText}</b> tepat.</p>${studyPopupWhyTrap(q)}`,
+      actions: [{ label: nextLabel, kind: "primary", id: "studyPopNext", onClick: goNext },
+                { label: "Lihat soal", kind: "ghost", onClick: closeStudyPopup }],
+    });
+  } else {
+    showStudyPopup({
+      tone: "bad", icon: "✗", kicker: `soal ${q.n} dari ${s.questions.length}`,
+      title: "Belum tepat",
+      bodyHtml: `<p>Pilihanmu <b>${esc(chosen)}</b>, padahal jawabannya <b>${esc(q.answer)}.${correctText}</b></p>${studyPopupWhyTrap(q)}<p class="study-pop-note">Tidak apa-apa. Baca Why dan Trap-nya, lalu lanjut. Soal yang salah bisa diulang lagi nanti tanpa mereset semuanya.</p>`,
+      actions: [{ label: "Pahami, lalu lanjut →", kind: "primary", id: "studyPopNext", onClick: goNext },
+                { label: "Lihat soal", kind: "ghost", onClick: closeStudyPopup }],
+    });
+  }
+}
+
+function showCompletionPopup() {
+  const s = state.study;
+  const correct = studyCorrectCount();
+  const total = s.questions.length;
+  const wrong = studyWrong();
+  const pct = total ? Math.round((correct / total) * 100) : 0;
+  const stars = pct >= 90 ? 3 : pct >= 60 ? 2 : pct >= 30 ? 1 : 0;
+  const starsHtml = [0, 1, 2].map((i) =>
+    `<span class="${i < stars ? "on" : ""}" style="animation-delay:${0.15 + i * 0.18}s">${i < stars ? "★" : "☆"}</span>`).join("");
+  const wrongChips = wrong.length
+    ? `<div class="study-pop-wrong"><p>Yang masih salah ${wrong.length} soal — klik untuk langsung ke soalnya:</p><div class="study-pop-chips">${
+        wrong.map(({ q, i }) => `<button type="button" class="study-pop-chip" data-i="${i}">Soal ${q.n}</button>`).join("")
+      }</div></div>`
+    : `<p class="study-pop-note">Semua soal benar. Rapi.</p>`;
+  const actions = [];
+  if (wrong.length) {
+    actions.push({ label: `↺ Ulangi yang salah saja (${wrong.length})`, kind: "primary", id: "studyPopRetryWrong", onClick: retryStudyWrong });
+  } else {
+    actions.push({ label: "Selesai", kind: "primary", onClick: closeStudyPopup });
+  }
+  actions.push({ label: "Tanya AIE", kind: "ghost", onClick: () => { closeStudyPopup(); if (window.AIE) window.AIE.open(); } });
+  actions.push({ label: "Ulangi dari awal", kind: "ghost", onClick: () => { studyReset(); closeStudyPopup(); } });
+  if (wrong.length) actions.push({ label: "Selesai", kind: "ghost", onClick: closeStudyPopup });
+
+  showStudyPopup({
+    tone: "done", icon: "★", kicker: `selesai · ${esc(s.title || "set soal")}`,
+    title: correct === total ? "Sempurna!" : "Modul selesai!",
+    bodyHtml: `
+      <div class="study-pop-stars">${starsHtml}</div>
+      <div class="study-pop-score">${correct}<span>/${total}</span></div>
+      <div class="study-pop-bar"><i data-w="${pct}"></i></div>
+      <div class="study-pop-stats">
+        <span><b>${pct}%</b> akurasi</span>
+        <span><b>${correct}</b> benar</span>
+        <span><b>${wrong.length}</b> salah</span>
+        <span><b>${fmtDuration(Date.now() - (s.startedAt || Date.now()))}</b> waktu</span>
+        <span>best <b>${s.best || correct}</b></span>
+      </div>
+      ${wrongChips}`,
+    actions,
+  });
+  $("studyPopBody").querySelectorAll(".study-pop-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      closeStudyPopup();
+      studyGo(Number(chip.dataset.i));
+    });
+  });
+}
+
+function retryStudyWrong() {
+  const s = state.study;
+  const wrong = studyWrong();
+  if (!wrong.length) { closeStudyPopup(); return; }
+  for (const { q } of wrong) {
+    delete s.revealed[q.n];
+    delete s.answers[q.n];
+  }
+  s.index = wrong[0].i;
+  saveStudyProgress();
+  renderStudyList();
+  renderStudyQuestion();
+  closeStudyPopup();
+  setStatus(`mengulang ${wrong.length} soal yang salah — yang benar tidak ikut tereset`);
+}
+
 function studyReset() {
   const s = state.study;
   if (!s.questions.length) return;
@@ -901,6 +1103,7 @@ function studyReset() {
   s.revealed = {};
   s.index = 0;
   s.best = 0;
+  s.startedAt = Date.now();
   saveStudyProgress();
   renderStudyList();
   renderStudyQuestion();
@@ -1072,6 +1275,17 @@ function bind() {
     } catch (e) { $("studyErr").textContent = e.message; }
   });
   $("studyCheckBtn").addEventListener("click", studyCheck);
+  if ($("studyPopClose")) $("studyPopClose").addEventListener("click", closeStudyPopup);
+  if ($("studyBackdrop")) $("studyBackdrop").addEventListener("click", closeStudyPopup);
+  document.addEventListener("keydown", (event) => {
+    const modal = $("studyModal");
+    if (!modal || modal.hidden) return;
+    if (event.key === "Escape") closeStudyPopup();
+    else if (event.key === "Enter" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || "")) {
+      const primary = $("studyPopActions").querySelector(".btn.primary");
+      if (primary && document.activeElement !== primary) { /* biarkan fokus bekerja */ }
+    }
+  });
   $("studyResetBtn").addEventListener("click", studyReset);
   $("studyPrevBtn").addEventListener("click", () => studyGo(state.study.index - 1));
   $("studyNextBtn").addEventListener("click", () => studyGo(state.study.index + 1));
@@ -1313,6 +1527,7 @@ window.XL = {
   playChunk, stopPlayback, doCompare, analyzeTranscript, parsePasted,
   loadStudy, setStudy, studyCheck, studyGo, studyReset, applyTheme,
   loadHealth, loadSettings, renderLog, openReport, closeReport,
+  showCompletionPopup, retryStudyWrong, closeStudyPopup,
 };
 
 init();

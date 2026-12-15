@@ -12,7 +12,7 @@
     } catch (_) { document.documentElement.dataset.theme = "dark"; }
   })();
 </script>
-<link rel="stylesheet" href="/static/styles.css?v=6">
+<link rel="stylesheet" href="/static/styles.css?v=7">
 <link rel="stylesheet" href="/static/aie.css?v=2">
 <link rel="icon" type="image/png" href="/static/assets/OEL.png">
 <link rel="apple-touch-icon" href="/static/assets/OEL.png">
@@ -420,6 +420,20 @@
   <span id="statusText">siap</span>
 </footer>
 
+<!-- ───────────────────── popup hasil study ───────────────────── -->
+<div class="study-modal" id="studyModal" hidden>
+  <div class="study-backdrop" id="studyBackdrop"></div>
+  <div class="study-pop-card" id="studyPopCard" role="dialog" aria-modal="true" aria-labelledby="studyPopTitle">
+    <div class="study-pop-particles" id="studyPopParticles" aria-hidden="true"></div>
+    <button class="study-pop-x" id="studyPopClose" aria-label="tutup popup">×</button>
+    <div class="study-pop-icon" id="studyPopIcon">✓</div>
+    <p class="study-pop-kicker" id="studyPopKicker"></p>
+    <h2 id="studyPopTitle"></h2>
+    <div class="study-pop-body" id="studyPopBody"></div>
+    <div class="study-pop-actions" id="studyPopActions"></div>
+  </div>
+</div>
+
 <!-- ───────────────────── laporkan kesalahan ───────────────────── -->
 <div class="report-modal" id="reportModal" hidden>
   <div class="report-backdrop" id="reportBackdrop"></div>
@@ -465,6 +479,6 @@
   })();
 </script>
 <script src="/static/aie.js?v=3"></script>
-<script src="/static/app.js?v=6"></script>
+<script src="/static/app.js?v=7"></script>
 </body>
 </html>

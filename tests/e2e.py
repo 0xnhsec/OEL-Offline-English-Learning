@@ -427,6 +427,13 @@ def test_browser() -> None:
         click("studyCheckBtn")
         fb = wait_js("return document.getElementById('studyFeedback').innerText;", 10) or ""
         check("study: feedback shows why", "Why" in fb and "Trap" in fb, fb[:100].replace("\n", " | "))
+        popup_ok = wait_js("return !document.getElementById('studyModal').hidden;", 10)
+        pop_title = js("return document.getElementById('studyPopTitle').textContent;") or ""
+        check("study: answer popup appears",
+              bool(popup_ok) and any(w in pop_title for w in ("Benar", "Tepat", "Nailed", "Manis")),
+              pop_title)
+        js("document.getElementById('studyPopNext')?.click();")
+        wait_js("return document.getElementById('studyModal').hidden;", 10)
         score = js("return document.getElementById('studyScore').textContent;") or ""
         check("study: score updated", "1/3" in score, score)
         click("studyResetBtn")
